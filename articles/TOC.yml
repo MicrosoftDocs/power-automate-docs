@@ -1087,7 +1087,7 @@
           href: object-centric-filters.md
         - name: Export OCPM semantic model into Fabric workspace (preview)
           href: object-centric-semantic-model.md
-    - name: Process Mining model context protocol (preview)
+    - name: Process Mining model context protocol
       items:
         - name: MCP server reference
           href: process-mining-mcp-server-reference.md
