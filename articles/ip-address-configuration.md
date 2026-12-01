@@ -43,7 +43,7 @@ For configuration details, use the links in the following table.
 |For details in this category  |Select from these links |
 |---------|---------|
 |[Allow flows to call your services](#allow-flows-to-call-your-services)     | </li><li>[Allow connector calls to your services](#allow-connector-calls-to-your-services)<br/></li><li>[Allowlist 'HTTP' and 'HTTP + Swagger' calls to your services](#allowlist-http-and-http--swagger-calls-to-your-services)        |
-|[Allow users on your network to use Power Automate](#allow-users-on-your-network-to-use-power-automate)     | </li><li>[Use the Power Automate web portal](#use-the-power-automate-web-portal)<br/></li><li>[Allow users on your network to use Power Automate mobile app](#allow-users-on-your-network-to-use-power-automate-mobile-app)<br/></li><li>[Allow users on your network to use "When an HTTP request is received" trigger](#allow-users-on-your-network-to-use-when-an-http-request-is-received-trigger)<br/></li><li>[Allow machines & users on your network to access Power Automate desktop services](#allow-machines--users-on-your-network-to-access-power-automate-desktop-services)<br/></li><li>[Global endpoints for desktop flows runtime](#global-endpoints-for-desktop-flows-runtime)<br/></li><li>[Global endpoints for Power Automate for desktop MSI installer](#global-endpoints-for-power-automate-for-desktop-msi-installer)<br/></li><li>[Public endpoints for desktop flows runtime](#public-endpoints-for-desktop-flows-runtime)<br/></li><li>[US Government endpoints for desktop flows runtime](#us-government-endpoints-for-desktop-flows-runtime)<br/></li><li>[21Vianet endpoints (China) for desktop flows runtime](#21vianet-endpoints-china-for-desktop-flows-runtime)       |
+|[Allow users on your network to use Power Automate](#allow-users-on-your-network-to-use-power-automate)     | </li><li>[Use the Power Automate web portal](#use-the-power-automate-web-portal)<br/></li><li>[Allow users on your network to use "When an HTTP request is received" trigger](#allow-users-on-your-network-to-use-when-an-http-request-is-received-trigger)<br/></li><li>[Allow machines & users on your network to access Power Automate desktop services](#allow-machines--users-on-your-network-to-access-power-automate-desktop-services)<br/></li><li>[Global endpoints for desktop flows runtime](#global-endpoints-for-desktop-flows-runtime)<br/></li><li>[Global endpoints for Power Automate for desktop MSI installer](#global-endpoints-for-power-automate-for-desktop-msi-installer)<br/></li><li>[Public endpoints for desktop flows runtime](#public-endpoints-for-desktop-flows-runtime)<br/></li><li>[US Government endpoints for desktop flows runtime](#us-government-endpoints-for-desktop-flows-runtime)<br/></li><li>[21Vianet endpoints (China) for desktop flows runtime](#21vianet-endpoints-china-for-desktop-flows-runtime)       |
 |[Other IP address articles](#other-ip-address-articles)     | </li><li>[Approval email delivery](#approval-email-delivery)<br/></li><li>[Azure SQL database](#azure-sql-database)     |
 
 ## Allow flows to call your services
@@ -106,16 +106,6 @@ The following table lists the services to which Power Automate connects. Ensure 
 | *.api.appsplatform.us <br> *.api.bap.appsplatform.us <br> *.logic.azure.us | https | Access to several Power Platform APIs (U.S. Government - DoD only). |
 | *.api.powerplatform.partner.microsoftonline.cn <br> *.api.bap.partner.microsoftonline.cn <br> *.logic.azure.cn | https | Access to several Power Platform APIs (21Vianet - China only). |
 | *.safelink.emails.azure.net | https | Links in emails from Power Automate. |
-
-### Allow users on your network to use Power Automate mobile app
-
-The following table lists additional endpoints you need when using Power Automate mobile app.
-
-| Domains | Protocols | Uses |
-| --------|  ---------| ---- |
-| *.events.data.microsoft.com   | https   | Send telemetry for all production regions and supported US sovereign clouds from the mobile app. |
-| collector.azure.cn   | https  |  Send telemetry for the Mooncake region from the mobile app. |
-| officeapps.live.com   | https   | Access to authentication and authorization endpoints for the mobile app.
 
 ### Allow users on your network to use "When an HTTP request is received" trigger
 

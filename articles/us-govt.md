@@ -7,7 +7,7 @@ author: kenseongtan
 ms.service: power-automate
 ms.subservice: cloud-flow
 ms.topic: how-to
-ms.date: 06/20/2024
+ms.date: 11/26/2024
 ms.author: kenseongtan
 ms.reviewer: cyanderson
 search.audienceType: 
@@ -123,7 +123,7 @@ Microsoft designed this platform and its operational procedures to meet the requ
 
 Power Automate US Government includes several features that allow users to connect to, and integrate with, other Microsoft enterprise service offerings such as Office 365 US Government, Dynamics 365 US Government, and Power Apps US Government.
 
-Power Automate US Government runs within Microsoft datacenters in a manner consistent with a multi-tenant, public cloud deployment model; however, client applications including, but not limited to the web-user client, Power Automate mobile application (when available), and any third-party client application that connects to Power Automate US Government, are not part of Power Automate US Government's accreditation boundary. Government customers are responsible for managing them.
+Power Automate US Government runs within Microsoft datacenters in a manner consistent with a multi-tenant, public cloud deployment model; however, client applications including, but not limited to the web-user client and any third-party client application that connects to Power Automate US Government, are not part of Power Automate US Government's accreditation boundary. Government customers are responsible for managing them.
 
 Power Automate US Government leverages the Office 365 customer administrator UI for customer administration and billing.
 
@@ -139,18 +139,6 @@ Power Automate US Government provides the ability to integrate third-party appli
 > Review the privacy and compliance statements provided by the third parties when assessing the appropriate use of these services for your organization.
 
 [Power Apps and Power Automate Governance Considerations](/power-platform/admin/governance-considerations) can help your organization bring awareness about the capabilities available across several related themes, such as architecture, security, alert and action, and monitoring.
-
-## Configure mobile clients
-
-Here are the steps that you must take to sign in with the Power Automate mobile client.
-
-1. On the sign-in page, select ![Wifi icon with a gear sign.](media/us-govt/icon-wifi-gear.png) (a wifi icon with a gear sign) in the upper-right corner.
-1. Select **Region settings**.
-1. Select GCC: US Government GCC
-1. Select OK.
-1. On the sign-in page, select **Sign in**.
-
-The mobile application will now use the US Government Cloud.
 
 ## Power Automate US Government and Azure Services
 

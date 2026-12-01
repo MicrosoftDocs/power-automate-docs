@@ -530,7 +530,7 @@ When you run this flow against your quote, it summarizes quote line items for th
 
 - **Monitor background workflow runs for failures**  
 
-  In Power Automate, use the **run-after setting** on an action to configure it to run when the previous action fails. For example, send a Power Automate mobile notification when the **update a row** action fails, or times out.
+  In Power Automate, use the **run-after setting** on an action to configure it to run when the previous action fails. For example, use the Microsoft Teams **Post a message to myself** action to send a message when the **update a row** action fails, or times out.
 
 ## FAQs
 

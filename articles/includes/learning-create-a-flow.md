@@ -59,6 +59,3 @@ You can think of the **trigger** as the starting action for the flow, which can 
 Other actions could be, send an **email**, post a **Tweet**, start an **approval**, or many others.
 These will all come into play later, as you build your own flows from scratch. 
 
-## Next Lesson
-The next lesson will look at the Power Automate Mobile app and its capabilities. 
-

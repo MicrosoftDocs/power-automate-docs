@@ -1,6 +1,46 @@
 {
   "redirections": [
     {
+      "source_path": "articles/mobile/overview-mobile.md",
+      "redirect_url": "/power-platform/important-changes-coming#deprecation-of-the-power-automate-mobile-app",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "articles/mobile/mobile-create-flow.md",
+      "redirect_url": "/power-platform/important-changes-coming#deprecation-of-the-power-automate-mobile-app",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "articles/mobile/manage-cloud-flows.md",
+      "redirect_url": "/power-platform/important-changes-coming#deprecation-of-the-power-automate-mobile-app",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "articles/mobile/widgets.md",
+      "redirect_url": "/power-platform/important-changes-coming#deprecation-of-the-power-automate-mobile-app",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "articles/mobile/manage-approvals.md",
+      "redirect_url": "/power-platform/important-changes-coming#deprecation-of-the-power-automate-mobile-app",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "articles/mobile/notifications.md",
+      "redirect_url": "/power-platform/important-changes-coming#deprecation-of-the-power-automate-mobile-app",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "articles/mobile-approvals.md",
+      "redirect_url": "/power-platform/important-changes-coming#deprecation-of-the-power-automate-mobile-app",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "articles/intune-support.md",
+      "redirect_url": "/power-platform/important-changes-coming#deprecation-of-the-power-automate-mobile-app",
+      "redirect_document_id": false
+    },
+    {
       "source_path": "articles/create-flows-power-apps.md",
       "redirect_url": "flow-types",
       "redirect_document_id": "false"
@@ -77,7 +117,7 @@
     },
     {
       "source_path": "articles/android.md",
-      "redirect_url": "mobile/overview-mobile",
+      "redirect_url": "/power-platform/important-changes-coming#deprecation-of-the-power-automate-mobile-app",
       "redirect_document_id": "false"
     },
     {
@@ -667,37 +707,37 @@
     },
     {
       "source_path": "articles/mobile/run-instant-flows.md",
-      "redirect_url": "/power-automate/mobile/manage-cloud-flows",
+      "redirect_url": "/power-platform/important-changes-coming#deprecation-of-the-power-automate-mobile-app",
       "redirect_document_id": false
     },
     {
       "source_path": "articles/mobile-manage-flows.md",
-      "redirect_url": "/power-automate/mobile/manage-cloud-flows",
+      "redirect_url": "/power-platform/important-changes-coming#deprecation-of-the-power-automate-mobile-app",
       "redirect_document_id": false
     },
     {
       "source_path": "articles/introduction-to-button-flows.md",
-      "redirect_url": "/power-automate/mobile/overview-mobile",
+      "redirect_url": "/power-platform/important-changes-coming#deprecation-of-the-power-automate-mobile-app",
       "redirect_document_id": false
     },
     {
       "source_path": "articles/introduction-to-button-trigger-tokens.md",
-      "redirect_url": "/power-automate/mobile/overview-mobile",
+      "redirect_url": "/power-platform/important-changes-coming#deprecation-of-the-power-automate-mobile-app",
       "redirect_document_id": false
     },
     {
       "source_path": "articles/button-flow-with-user-input-tokens.md",
-      "redirect_url": "/power-automate/mobile/overview-mobile",
+      "redirect_url": "/power-platform/important-changes-coming#deprecation-of-the-power-automate-mobile-app",
       "redirect_document_id": false
     },
     {
       "source_path": "articles/share-buttons.md",
-      "redirect_url": "/power-automate/mobile/overview-mobile",
+      "redirect_url": "/power-platform/important-changes-coming#deprecation-of-the-power-automate-mobile-app",
       "redirect_document_id": false
     },
     {
       "source_path": "articles/mobile-create-flow.md",
-      "redirect_url": "/power-automate/mobile/mobile-create-flow",
+      "redirect_url": "/power-platform/important-changes-coming#deprecation-of-the-power-automate-mobile-app",
       "redirect_document_id": false
     },
     {
@@ -737,7 +777,7 @@
     },
     {
       "source_path": "articles/mobile-monitor-activity.md",
-      "redirect_url": "/power-automate/mobile/manage-cloud-flows",
+      "redirect_url": "/power-platform/important-changes-coming#deprecation-of-the-power-automate-mobile-app",
       "redirect_document_id": false
     },
     {

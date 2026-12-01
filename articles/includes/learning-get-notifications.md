@@ -1,16 +1,17 @@
-A common use of **Power Automate** is to get a **notification** when something happens.  Notifications can be **emails**, **text messages**, or **push notifications on your phone**.
+A common use of **Power Automate** is to get a **notification** when something happens. Notifications can be **emails**, **text messages**, or **Teams messages**.
 
-![From a template.](./media/learning-get-notifications/template-notifications.png)
+## Prerequisites
 
-## Required app
-It's easy to create a cloud flow that sends push notifications to your **mobile device**.  You can create the flow in the **mobile app** or at the [Power Automate portal](https://make.powerautomate.com), but you'll need the **mobile app** to receive push notifications. The Power Automate mobile app is available for [Android](https://aka.ms/flowmobiledocsandroid), [iOS](https://aka.ms/flowmobiledocsios), and [Windows Phone](https://aka.ms/flowmobilewindows).
-
-If you are using an unsupported mobile device, consider using **SMS messages** (texts) to receive notifications instead of push notifications.
+To send a Teams message to yourself, you need a Microsoft Teams account and a connection to Microsoft Teams in Power Automate.
 
 ## Creating flows that send notifications
-You can **use a template**, like in the video above, or you can use the *Send a push notification* **action** when creating a cloud flow **from scratch**.  You can include **dynamic content** from other actions or triggers.
+At the [Power Automate portal](https://make.powerautomate.com), create or edit a cloud flow with the trigger you want to use, then add a Teams action:
 
-![From scratch.](./media/learning-get-notifications/notification-action.png)
+1. Add a new action after the trigger.
+1. Search for **Teams**, and then select **Post a message to myself** under the **Microsoft Teams** connector.
+1. If prompted, sign in with the Teams account where you want to receive the message.
+1. In the **Content** field, enter your message. You can include **dynamic content** from the trigger or earlier actions.
+1. Save your flow and trigger it to test that the message appears in your own chat in Teams.
 
 ## Next lesson
 Now that you've seen how to **receive notifications**, let's look at using Power Automate to **copy files**.

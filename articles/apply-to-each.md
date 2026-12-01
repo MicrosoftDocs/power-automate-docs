@@ -45,7 +45,8 @@ To complete this tutorial, you need the following prerequisites:
 
 - An account that's registered to use [Power Automate](https://make.powerautomate.com).
 - A Microsoft 365 Outlook account.
-- Connections to Microsoft 365 Outlook and the push notification service.
+- A Microsoft Teams account.
+- Connections to Microsoft 365 Outlook and Microsoft Teams.
 
 For detailed information about using SharePoint with Power Automate, see the [SharePoint documentation](/sharepoint/dev/business-apps/power-automate/sharepoint-connector-actions-triggers).
 
@@ -104,7 +105,7 @@ So far, you created a simple flow that gets some emails from your inbox. The flo
 
 1. Search for "teams," and then select the **Post a message to myself** action.
 
-1. On the **Post a message to myself** card, in the **Body content** field, enter the details for the push notification that gets sent if the subject of an email contains "meet now" and the **Importance** is **high**.
+1. On the **Post a message to myself** card, in the **Content** field, enter the details for the Teams message that gets sent if the subject of an email contains "meet now" and the **Importance** is **high**.
 
 1. Select the **False** branch to select the recipients.
     * Select **Insert a new action**, and then type **get manager** in the search field.
@@ -128,7 +129,7 @@ Next, define what should happen if the search condition (the email was sent from
 
 1. Search for "teams", and then select the **Post a message to myself** action.
 
-1. On the **Post a message to myself 1** card, provide the details for the message to send if the email is from your boss.
+1. On the **Post a message to myself 1** card, in the **Content** field, provide the details for the message to send if the email is from your boss.
 
 1. Select **Insert a new action**.
 

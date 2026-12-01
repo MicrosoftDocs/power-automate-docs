@@ -64,7 +64,6 @@ Now that you've registered and configured your bttn, let's get started creating 
    
     ![sign in.](./media/bttn-button-flows/sign-into-flow.png)
    
-    Note: As an alternative, you can create flows in the Power Automate mobile app for [Android](https://aka.ms/flowmobiledocsandroid), [iOS](https://aka.ms/flowmobiledocsios), or [Windows Phone](https://aka.ms/flowmobilewindows).
 2. Enter **bttn** into the search box, and then select the search icon.
    
     ![search.](./media/bttn-button-flows/bttn-search-template.png)
@@ -103,7 +102,7 @@ Now that you've registered and configured your bttn, let's get started creating 
 1. Press the button on your bttn.
 2. View your flow's run history to confirm that it ran successfully.
    
-    You can check run history on the Power Automate website or on your mobile device.
+    You can check run history on the Power Automate website.
    
     Note: The run status is set to **running** until someone selects **Acknowledge** in the support-request email.
 3. You can also confirm that the email was sent to the support team.

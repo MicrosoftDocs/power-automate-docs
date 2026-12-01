@@ -64,11 +64,6 @@ sections:
              You can run Power Automate on all modern devices, and browsers.
 
       - question: |
-         Supported devices
-        answer: |
-              Power Automate runs great on modern devices. If you need to manage Power Automate from a mobile device, try the Power Automate mobile app that's available on [iPhone](https://itunes.apple.com/app/microsoft-flow/id1094928825?ls=1&mt=8) or [Android](https://play.google.com/store/apps/details?id=com.microsoft.flow).
-          
-      - question: |
          Supported browsers
         answer: |
           We recommend that you use the most up-to-date browser that's compatible with your operating system. We support the following browsers:
@@ -147,11 +142,6 @@ sections:
           - [Blog](https://www.microsoft.com/power-platform/blog/power-automate/?msockid=1f9daafa48b366b40ce2beb2490967ab)
           - [Community](https://community.powerplatform.com/forums/thread/?groupid=46ce02a3-e1a7-4176-81fc-d93a4001d287)
 
-      - question: |
-         What operating systems does the mobile app for Power Automate support?
-        answer: |
-              The Power Automate mobile app is available on [Android](https://aka.ms/flowmobiledocsandroid), [iOS](https://aka.ms/flowmobiledocsios), or [Windows Phone](https://aka.ms/flowmobilewindows).
-          
       - question: |
          Can flows be turned off or disabled?
         answer: |
