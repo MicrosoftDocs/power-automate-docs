@@ -34,7 +34,7 @@ When you reference a variable, use the variable's name as the token, not the act
 
 ## Prerequisites
 
-Before you can add actions for creating and working with variables, your flow must start with a [trigger](triggers-introduction.md). You can't use a mobile device to add variables.
+Before you can add actions for creating and working with variables, your flow must start with a [trigger](triggers-introduction.md).
 
 To work with variables, you need:
 

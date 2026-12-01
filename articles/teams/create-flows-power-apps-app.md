@@ -21,7 +21,7 @@ search.audienceType:
 
 # Create flows by using the Power Apps app in Microsoft Teams
 
-You can build flows to customize and add value to Teams from within the new Power Apps app in Teams. You can create [instant](../mobile/mobile-create-flow.md), [scheduled](../run-scheduled-tasks.md), and [automated](../get-started-logic-flow.md) flows, with access to more than 350 connectors. This number includes a connector to work with [Microsoft Dataverse for Teams tables](/powerapps/teams/overview-data-platform#tables-in-dataverse-for-teams) within Teams.
+You can build flows to customize and add value to Teams from within the new Power Apps app in Teams. You can create instant, [scheduled](../run-scheduled-tasks.md), and [automated](../get-started-logic-flow.md) flows, with access to more than 350 connectors. This number includes a connector to work with [Microsoft Dataverse for Teams tables](/powerapps/teams/overview-data-platform#tables-in-dataverse-for-teams) within Teams.
 
 > [!NOTE]
 > You need a [Power Automate license](https://make.powerautomate.com/pricing/) to access all Power Automate [connectors](/Connectors/connector-reference/), including the premium connectors. Users with a Microsoft 365 license can use all standard connectors.
@@ -36,7 +36,7 @@ You can build flows to customize and add value to Teams from within the new Powe
 
 1. Go to the **Build** tab in your Power Apps app, and then select **See all**.
 
-1. Select **New**, select **Cloud flow**, and then select the type of flow you want to create. You can create the following types of flows: [Instant](../mobile/mobile-create-flow.md), [Scheduled](../run-scheduled-tasks.md), and [Automated](../get-started-logic-flow.md).
+1. Select **New**, select **Cloud flow**, and then select the type of flow you want to create. You can create the following types of flows: Instant, [Scheduled](../run-scheduled-tasks.md), and [Automated](../get-started-logic-flow.md).
 
    :::image type="content" source="../media/overview-teams-flows/new-flow.png" alt-text="Create a cloud flow.":::
 

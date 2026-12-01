@@ -22,7 +22,7 @@ You can cancel or resubmit your flow runs in bulk instead of one at a time.
 
 ## Resubmit flow runs initiated by instant triggers
 
-Administrators can enable users to resubmit flow runs initiated by instant triggers. Instant triggers, which are used to manually start flows, can be activated through Power Automate, a mobile app, or a button in a canvas app.
+Administrators can enable users to resubmit flow runs initiated by instant triggers. Instant triggers, which are used to manually start flows, can be activated through the Power Automate portal or a button in a canvas app.
 
 > [!IMPORTANT]
 > Users can always resubmit their own flow runs initiated by instant triggers. To allow users to also resubmit flow runs initiated by other users, enable the **Power Automate flow run resubmission** setting in the Power Platform admin center.

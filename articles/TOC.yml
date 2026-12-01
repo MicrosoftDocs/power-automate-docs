@@ -148,7 +148,6 @@
       items:
         - name: Watch a cloud flow
           href: see-a-flow-run.md
-          displayName: Monitor flow activity on mobile devices
         - name: Understand flow failure notifications
           href: understand-flow-failure-notifications.md
         - name: Troubleshoot a cloud flow
@@ -185,20 +184,6 @@
       href: /power-platform/admin/app-insights-cloud-flow
     - name: Limits and configuration
       href: limits-and-config.md
-    - name: Power Automate mobile app
-      items:
-        - name: Overview
-          href: ./mobile/overview-mobile.md
-        - name: Create flows from your phone
-          href: ./mobile/mobile-create-flow.md
-        - name: Manage cloud flows
-          href: ./mobile/manage-cloud-flows.md
-        - name: Create widgets
-          href: ./mobile/widgets.md
-        - name: Manage approvals
-          href: ./mobile/manage-approvals.md
-        - name: Receive notifications
-          href: ./mobile/notifications.md
     - name: Use flows in other apps
       items:
         - name: Use flows with approvals
@@ -227,8 +212,6 @@
               href: all-assigned-must-approve.md
             - name: Wait for approval
               href: wait-for-approvals.md
-            - name: Mobile approvals
-              href: mobile-approvals.md
             - name: Request approvals from groups
               href: group-approvals.md
             - name: Integrated approvals
@@ -1379,8 +1362,6 @@
       href: ./desktop-flows/machine-group-certificates-admins.md
     - name: Data loss prevention (DLP) policy creation
       href: prevent-data-loss.md
-    - name: Support Intune in mobile apps
-      href: intune-support.md
     - name: Introduction to data groups
       href: introduction-to-data-groups.md
     - name: View sharing and connectors analytics reports

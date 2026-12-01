@@ -127,7 +127,7 @@ Congratulations, your flow is complete! If you followed along, your flow resembl
 
 ![overall flow image.](media/all-assigned-must-approve/overall-flow.png)
 
-Now, whenever an item is added to your SharePoint list, or if an item changes, your flow triggers and sends approval requests to all approvers whom are listed in the **Assigned to** box of the **Start and wait for an approval** card. Your flow sends approval requests via the Power Automate mobile app and via email. The person who creates the item in SharePoint gets an email that summarizes the results, clearly indicating if the request was approved or rejected.
+Now, whenever an item is added to your SharePoint list, or if an item changes, your flow triggers and sends approval requests to all approvers whom are listed in the **Assigned to** box of the **Start and wait for an approval** card. Your flow sends approval requests via email. The person who creates the item in SharePoint gets an email that summarizes the results, clearly indicating if the request was approved or rejected.
 
 Here's an example of the approval request that's sent to each approver.
 
@@ -143,4 +143,3 @@ Here's an example of what a response and a response summary might look like afte
 * [Sequential modern approvals](sequential-modern-approvals.md)
 * [Parallel modern approvals](parallel-modern-approvals.md)
 * [Approvals and Dataverse](common-data-model-approve.md)
-* [Approve requests on the go](mobile-approvals.md)

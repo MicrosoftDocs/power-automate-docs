@@ -469,7 +469,6 @@ Now that you created and tested your flow, be sure to let others know how to use
 - [Manage approval requests](approve-reject-requests.md)
 - [Manage sequential approvals](sequential-modern-approvals.md)
 - [Create parallel approval workflows](parallel-modern-approvals.md)
-- Install the Power Automate mobile app for [Android](https://aka.ms/flowmobiledocsandroid) or [iOS](https://aka.ms/flowmobiledocsios)
 - [Training: Build approval flows with Power Automate (module)](/training/modules/build-approval-flows/)
 - [Training: Automate an approval process in Power Automate (module)](/training/modules/approvals-power-automate/)
 
