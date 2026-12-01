@@ -24,9 +24,7 @@ For example, you can **automate** these tasks:
 * Collect data about your business, and share that information with your team.
 * Automate approval workflows.
 
-A common use of Power Automate is to **receive notifications**. For example, you can instantly receive an email or a push notification on your phone whenever a sales lead is added to Dynamics 365 or Salesforce.
-
-![Example of a notification mail or a push notification.](./media/learning-introduce-flow/sales-lead.png)
+A common use of Power Automate is to **receive notifications**. For example, you can receive an email or a Teams message whenever a sales lead is added to Dynamics 365 or Salesforce.
 
 You can also **use Power Automate to copy files**. For example, you can ensure that any file that's added to Dropbox gets **automatically copied** to SharePoint where your team can find it.
 
@@ -44,23 +42,20 @@ And finally, **you can automate approval loops** for, as an example, vacation re
 
 ![List of vacation requests in SharePoint.](./media/learning-introduce-flow/vacation-requests.png)
 
-For more ideas, **browse our list of templates**, which help you build flows in just a few steps. For example, you can easily build flows to **send yourself weather forecasts**, reminders at regular intervals, or phone notifications whenever your manager sends you mail.
+For more ideas, **browse our list of templates**, which help you build flows in just a few steps. For example, you can easily build flows to **send yourself weather forecasts**, reminders at regular intervals, or Teams messages whenever your manager sends you mail.
 
 ![List of templates.](./media/learning-introduce-flow/templates-you-might-use.png)
 
 Got an idea for a cloud flow that you don't see in the list? Create your own from scratch and, if you want, share it with the community!
 
 ## Where can I create and administer a cloud flow?
-You can create a cloud flow and perform administrative tasks **in a browser** or **on your phone** - if you download the mobile app for Power Automate.
-
-![Screen shot of mobile app.](./media/learning-introduce-flow/screen-mobile-app.png)  
+You can create a cloud flow and perform administrative tasks **in a browser** at the [Power Automate portal](https://make.powerautomate.com).
 
 You can perform these tasks, among others:
 
 * Turn flows on or off from wherever you are.
 * See when a cloud flow has failed.
 * Review detailed run-history reports.
-* View and filter runs by notification type.
 
 ## A brief tour of Power Automate
 Let's jump into the tool, and we'll show you around. We have tons of information for you to learn about how to use Power Automate.

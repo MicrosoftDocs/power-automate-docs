@@ -34,7 +34,7 @@ The limits to the number of actions a cloud flow can run in a day are based on y
 
 API request limits are different from [connector throttling limits](#api-throughput-limits-on-connectors). They apply to all runs across all your flows in a 24-hour period. To view the number of actions a flow runs, go to the flow details page, select **Analytics**, and then select the **Actions** tab.
 
-Even when a flow makes few Power Platform requests, it can still reach the limits if it runs more frequently than you expect. For example, you might create a cloud flow that sends you a push notification whenever your manager sends you an email. The flow runs every time you get an email from anyone, because it must check whether the email came from your manager.
+Even when a flow makes few Power Platform requests, it can still reach the limits if it runs more frequently than you expect. For example, you might create a cloud flow that sends you a Teams message whenever your manager sends you an email. The flow runs every time you get an email from anyone, because it must check whether the email came from your manager.
 
 Use the following guidelines to estimate the request usage of a flow:
 

@@ -30,7 +30,7 @@ Cloud flows you create in a solution are known as *solution-aware cloud flows* o
 
 ## Prerequisites
 
-You need to have at least one solution before you can create a solution-aware flow.
+You need to have at least one solution before you can create a solution-aware flow. To follow the example in this article, you also need Microsoft 365 Outlook and Microsoft Teams accounts, with connections to both services.
 
 ## Create a solution-aware cloud flow
 
@@ -53,7 +53,7 @@ You need to have at least one solution before you can create a solution-aware fl
 
 1. Use the available connectors and triggers to build your flow.
 
-   In this example, build a flow that sends a notification when an email arrives in your inbox.
+   In this example, build a flow that sends a message to your own chat in Microsoft Teams when an email arrives in your inbox.
 
 1. Enter a name for your flow.
 
@@ -67,17 +67,15 @@ You need to have at least one solution before you can create a solution-aware fl
 
 1. Select **New step**.
 
-1. Search for **Notification**, and then select the **Send me a mobile notification** action.
+1. Search for **Teams**, and then select the **Post a message to myself** action under the **Microsoft Teams** connector.
 
-   :::image type="content" alt-text="Screenshot of the new notification action selected." source="./media/create-flow-solution/new-notification.png":::
+1. If prompted, sign in to Microsoft Teams with the account where you want to receive the message.
 
-1. Add the **Subject** dynamic token to the **Text** field of the **Send me a mobile notification** card.
+1. On the **Post a message to myself** card, add the **Subject** dynamic token from the email trigger to the **Content** field.
 
 1. Select **Save** to save your flow.
 
-   Your flow should look like the following screenshot.
-
-   :::image type="content" alt-text="Screenshot of the completed flow with the When a new email arrives trigger and the Send me a mobile notification action." source="./media/create-flow-solution/new-email-notification-flow.png":::
+1. Send an email to your inbox to test the flow. Confirm that the email subject appears in your own chat in Teams.
 
 1. Select **Solutions** to see your flow in the solution.
 

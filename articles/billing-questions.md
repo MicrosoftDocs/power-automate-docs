@@ -59,9 +59,9 @@ To upgrade, use a work or school account, or create a [Microsoft 365 trial accou
 
 ## Why did I run out of runs when my flow only ran a few times?
 
-Certain flows may run more frequently than you expect. For example, you might create a cloud flow that sends you a push notification whenever your manager sends you an email. That flow must run every time you get an email (from anyone) because the flow must check whether the email came from your manager. This action counts as a run.
+Certain flows may run more frequently than you expect. For example, you might create a cloud flow that sends you a Teams message whenever your manager sends you an email. That flow must run every time you get an email (from anyone) because the flow must check whether the email came from your manager. This action counts as a run.
 
-You can work around this issue by putting all the filtering you need into the trigger. In the push notification example, expand the **Advanced Options** menu, and then provide your manager's email address in the **From** field.
+You can work around this issue by putting all the filtering you need into the trigger. In the Teams message example, expand the **Advanced Options** menu, and then provide your manager's email address in the **From** field.
 
 ## Other limits and caveats
 

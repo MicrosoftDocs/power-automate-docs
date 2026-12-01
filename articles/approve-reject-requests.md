@@ -53,5 +53,3 @@ If you're receiving approvals in an unexpected language, the recipient should mo
 - [Create approval flows](modern-approvals.md)
 - [Create sequential approval flows](sequential-modern-approvals.md)
 - [Create parallel approval flows](parallel-modern-approvals.md)
-- [Install the Power Automate mobile app for Android](https://aka.ms/flowmobiledocsandroid)
-- [Install the Power Automate mobile app for iOS](https://aka.ms/flowmobiledocsios)

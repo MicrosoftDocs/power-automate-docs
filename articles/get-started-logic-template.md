@@ -75,8 +75,7 @@ Now, when your manager sends you an email, you receive a Slack message that cont
 
 ## Related information
 
-- [Watch your flow in action](see-a-flow-run.md)
-- [Publish your own template](publish-a-template.md)
+- [Troubleshoot a cloud flow](fix-flow-failures.md)
 - [Use a template with Microsoft Dataverse](common-data-model-intro.md)
 - [Get started with team flows and invite others to collaborate with you to design flows](create-team-flows.md)
 

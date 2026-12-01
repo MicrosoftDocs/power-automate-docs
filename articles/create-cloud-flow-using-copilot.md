@@ -96,7 +96,7 @@ This section describes some example scenarios of how you can interact with Copil
 | From the Home page or Describe it to design it  | Inside canvas   |
 |-------------------------------------------------|-----------------|
 | When an email arrives from contoso@gmail.com, post in Teams.  | Ask Copilot to edit the flow: **I want to send the email subject to Teams channel.** Or ask Copilot what your flow does: **What does my flow do?**  |
-| When an item is created in SharePoint, send me a mobile notification.  | Edit the flow with this prompt: **I want to send the item title to notification.** Or edit the flow with this prompt: **I don’t want to receive mobile notification. Send me an email instead.**  |
+| When an item is created in SharePoint, send me a Teams message.  | Edit the flow with this prompt: **I want to include the item title in the Teams message.** Or edit the flow with this prompt: **Send me an email instead of a Teams message.**  |
 
 > [!TIP]
 > For more examples you can try out, go to the prompt library in the [Sample Solutions Gallery](https://aka.ms/prompts/powerautomate-copilot).
