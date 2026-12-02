@@ -64,8 +64,6 @@ additionalContent:
           url: ./desktop-flows/create-flow.md
     - title: AI copilot capabilities
       links:
-        - text: Copilot in cloud flows
-          url: ./copilot-overview.md#copilot-in-cloud-flows
         - text: Copilot in Process Mining
           url: ./copilot-overview.md#copilot-in-process-mining
         - text: Copilot in desktop flows

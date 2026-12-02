@@ -20,9 +20,7 @@ search.audienceType:
   - enduser
 ms.collection:
   - get-started
-  - bap-ai-copilot
 ms.custom:
-  - copilot-scenario-highlight
   - sfi-image-nochange
 ---
 
@@ -37,39 +35,6 @@ Create a cloud flow that automatically performs one or more tasks when an event 
 - Office 365 credentials
 
 ## Create a cloud flow
-
-[!INCLUDE[copilot-tab-experience](./includes/copilot-tab-experience.md)]
-
-# [Using copilot](#tab/using-copilot)
-
-With Copilot, you can create a cloud flow using natural language. Copilot generates a flow based on your prompt. You can use it as is, or customize it further. Learn more in [Configure your cloud flow in the designer](#configure-your-cloud-flow-in-the-designer).
-
-1. Sign in to [Power Automate](https://make.powerautomate.com).
-1. Copy the following prompt and paste it in the Copilot field:
-
-    ```copilot-prompt
-    when a new tweet is posted, send an email to eug@contoso.com with X username
-    ```
-
-1. Select **Submit**.
-
-    Based on the description, Copilot begins to create a suggested *trigger* and *actions* for your flow. A trigger is an event that starts a cloud flow. Actions are the events you want the flow to do after the trigger event takes place.
-
-    In this example, the trigger is **When a new tweet is posted** and the actions are **Get user** and **Send an email**.
-
-    :::image type="content" source="./media/get-started-logic-flow/copilot-natural-language-new-designer.png" alt-text="Screenshot of a prompt that uses natural language in Copilot.":::
-
-1. Select **Keep it and continue**.
-
-1. Review your connected apps and services to X and Outlook. A green checkmark indicates that the connection is valid. Note: the X (Twitter) connector requires signing in with a valid X/Twitter account before the connection shows as valid and the flow can be created or tested.
-1. Select **Create flow**. Your flow appears on the designer.
-1. Save the flow and it's ready to use.
-
-   Your flow triggers when new tweets mentioning the key phrase *Contoso Company* are posted. It also sends an email to the specified email address in the **Send an email** action.
-
-1. Go to [Test your flow](#test-your-flow).
-
-# [Without copilot](#tab/without-copilot)
 
 1. Sign in to [Power Automate](https://make.powerautomate.com).
 1. From the navigation bar on the left, select **My flows**. The **Flows** pane opens. By default, the **Flows** pane is configured to create cloud flows.
@@ -91,9 +56,9 @@ With Copilot, you can create a cloud flow using natural language. Copilot genera
 
 1. At the bottom of the screen, select **Sign in**. The connection is created and there is a **When a new tweet is posted** node on the designer canvas.
 
-1. Go to [Configure your cloud flow in the designer](#configure-your-cloud-flow-in-the-designer).
+1. In the trigger's **Search text** field, enter **Contoso Company**. The flow runs when a new tweet contains this phrase.
 
----
+1. Go to [Configure your cloud flow in the designer](#configure-your-cloud-flow-in-the-designer).
 
 ## Configure your cloud flow in the designer
 

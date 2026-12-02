@@ -61,7 +61,9 @@ This is especially important in pay-as-you-go environments, where every flow run
 
         :::image type="content" source="./media/triggers-introduction/copilot-trigger-add-new-designer.png" alt-text="Screenshot of the trigger Settings tab with the Add option under Trigger conditions highlighted.":::
 
-1. Add an expression. Learn how to use expressions in [Use expressions in conditions to check multiple values](use-expressions-in-conditions.md). Learn more in [Create, update, and fix expressions with Copilot expression assistant](expressions-copilot.md).
+1. Add an expression. Learn how to use expressions in [Use expressions in conditions to check multiple values](use-expressions-in-conditions.md).
+
+    Learn more in [Create, update, and fix expressions with Copilot expression assistant](expressions-copilot.md).
 
     Every trigger condition must start with the **@** symbol.
 
@@ -101,7 +103,9 @@ Your flow can generate expressions for you.
 
     :::image type="content" source="./media/triggers-introduction/add-trigger-condition.png" alt-text="Screenshot showing the Add button highlighted under Trigger Conditions in the flow trigger settings.":::
 
-1. Add an expression and then select **Done**. Learn how to use expressions in [Use expressions in conditions to check multiple values](use-expressions-in-conditions.md). Learn more in [Create, update, and fix expressions with Copilot expression assistant](expressions-copilot.md).
+1. Add an expression and then select **Done**. Learn how to use expressions in [Use expressions in conditions to check multiple values](use-expressions-in-conditions.md).
+
+    Learn more in [Create, update, and fix expressions with Copilot expression assistant](expressions-copilot.md).
 
     Every trigger condition must start with the **@** symbol.
 

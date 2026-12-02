@@ -1,5 +1,5 @@
 ---
-title: Create your first cloud flow without Copilot
+title: Create your first cloud flow
 description: Learn how to create a cloud flow from scratch.
 suite: flow
 author: kewaiss
@@ -19,9 +19,9 @@ search.audienceType:
   - enduser
 ---
 
-# Create your first cloud flow without Copilot
+# Create your first cloud flow
 
-If you're creating a cloud flow without Copilot, you can choose from three cloud flow types depending on what you want to automate:
+You can choose from three cloud flow types depending on what you want to automate:
 
 - **Automated cloud flow**: Create an automation that's triggered by an event such as the arrival of an email from a specific person, or a mention of your company in social media.
 - **Instant cloud flow**: Start an automation with the selection of a button.
@@ -29,17 +29,15 @@ If you're creating a cloud flow without Copilot, you can choose from three cloud
 
 Learn more about the types of cloud flows, when to use them, examples, and benefits in [Types of cloud flows](overview-cloud.md#types-of-cloud-flows).
 
-Create your flow without Copilot if you prefer a more hands-on approach to building your flows, or don't have access to Copilot.
+## Create a cloud flow
 
-## Create a cloud flow without Copilot
-
-The main steps to create a cloud flow without Copilot are the same for any of the cloud flow types. This section uses a scheduled cloud flow as an example. Each screen in the create process guides you with instructions.
+The main steps to create a cloud flow are the same for any of the cloud flow types. This section uses a scheduled cloud flow as an example. Each screen in the create process guides you with instructions.
 
 1. Sign in to [Power Automate](https://make.powerautomate.com).
 1. On the navigation menu to the left, select **Create**.
 1. Under **Start from blank**, select **Scheduled cloud flow**.
 
-   :::image type="content" source="media/get-started-with-cloud-flows/start-from-blank.png" alt-text="Screenshot of the Copilot interface showing the 'Keep it and continue' button.":::
+   :::image type="content" source="media/get-started-with-cloud-flows/start-from-blank.png" alt-text="Screenshot of the Start from blank options with Scheduled cloud flow selected.":::
 
 1. In the **Flow name** field, enter a name for your flow. The name used in this tutorial is *Newsletter*.
 1. In the **Starting** field, select the calendar icon and then select **6/1/25** at **12:00 AM**.

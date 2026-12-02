@@ -15,7 +15,6 @@ search.audienceType:
   - flowmaker
   - enduser
 ms.custom:
-  - copilot-scenario-highlight
   - sfi-image-nochange
 ---
 
@@ -35,37 +34,16 @@ Here's what you need to complete this tutorial.
 
 ## Create a cloud flow
 
-[!INCLUDE[copilot-tab-experience](./includes/copilot-tab-experience.md)]
-
-# [Using copilot](#tab/using-copilot)
-
-1. Sign in to [Power Automate](https://make.powerautomate.com).
-1. Ask Copilot to create a flow for you. Copy the following prompt and paste it in the Copilot field:
-
-    ```copilot-prompt
-    Every week, list rows in an Excel table, and if the Status column equals Succeeded or claim manager's email is jake@contoso.com, delete Excel row.
-    ```
-
-1. Select **Generate**.
-1. Select **Keep it and continue**.
-1. Review the connections. If your data sources are connected properly, a green checkmark appears next to the app or service. If a green checkmark doesn't appear, select the app or service and follow the instructions.
-1. After your connections are set, select **Create flow**. The *designer* screen opens. This is where you can configure your cloud flow, if necessary.
-1. Go to [Select the spreadsheet and get all rows](#select-the-spreadsheet-and-get-all-rows).
-
-# [Without copilot](#tab/without-copilot)
-
 1. Sign in to [Power Automate](https://make.powerautomate.com).
 1. On the left pane, select **My flows**.
 1. Select **New flow** > **Scheduled cloud flow**.
 1. Enter a name for your flow.
-1. In the **Repeats every** field dropdown menu, select **Day** to set the schedule to run the cloud flow once daily.
+1. In the **Repeat every** field, enter **1** and select **Week** to run the cloud flow once weekly.
 1. Select the **Create** button to open the *designer*.
 
     You can configure your cloud flow in either the [new designer](flows-designer.md) or the classic designer. The steps are similar in both designers. Learn more (with examples) in [Identify differences between the new designer and the classic designer](flows-designer.md#identify-differences-between-the-new-designer-and-the-classic-designer).
 
 1. Go to [Select the spreadsheet and get all rows](#select-the-spreadsheet-and-get-all-rows).
-
----
 
 ## Select the spreadsheet and get all rows
 
@@ -87,6 +65,8 @@ To work with your spreadsheet, begin in the *designer*. Do this in either the [n
 # [New designer](#tab/new-designer)
 
 1. [Create a cloud flow](#create-a-cloud-flow) or select one from the list of your existing cloud flows by selecting **My flows** on the left navigation pane > **Edit**.
+1. Below the **Recurrence** trigger, select the plus sign (**+**) to add an action.
+1. Search for **Excel Online (Business)** and select **List rows present in a table**.
 1. In the designer, select the **List rows present in a table** action card.
 1. In the **Parameters** tab, select the **Location**, **Document Library**, **File**, and **Table**.
 

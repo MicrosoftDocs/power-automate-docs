@@ -25,36 +25,21 @@ Cloud flows are automated workflows that connect your apps and services to help 
 
 ## Options to create cloud flows
 
-Power Automate provides two options to create cloud flows: using Copilot or from scratch.
+Create cloud flows using the **Create** button in Power Automate. You can start from a blank flow or use a template and configure it in the *designer*. Power Automate provides two designers: the new designer and the classic designer. The *new designer* is the default experience, but you can switch to the *classic designer*.
 
-You can use Copilot to create cloud flows by describing what you want to automate in natural language (also referred to as a prompt). Copilot then suggests actions and helps you build the flow based on your prompt. Copilot is turned on by default, but your admin can disable it.
+Learn more in [Create your first cloud flow](create-cloud-flow-without-copilot.md) and [Create a cloud flow from a template](get-started-logic-template.md).
 
-Learn more in [Create your first cloud flow using Copilot](create-cloud-flow-using-copilot.md).
-
-You can also create cloud flows from scratch (without Copilot) using the **Create** button in Power Automate. This option allows you to start from a blank flow or use a template and configure it in the *designer*. Power Automate provides two designers for you to choose from: the new designer and the classic designer. The *new designer* is the default experience, but you can switch to the *classic designer*. Create your flow from scratch if you prefer a more hands-on approach to building your flows, or don't have access to Copilot.
-
-Learn more in [Create your first cloud flow without Copilot](create-cloud-flow-without-copilot.md).
-
-Copilot is available only in the new designer. To help you decide which option to use to create your cloud flow, use the following table.
-
-| Option  | Available in new designer? | Available in classic designer?
-|---------|:---------:|:---------:|
-| Use Copilot     |    Yes     |   No      |
-| Without Copilot |   Yes      |   Yes      |
-
-Get answers to frequently asked questions about Copilot in cloud flows in [Copilot in cloud flows FAQ](faq-copilot-cloud-flows.yml).
+To create and edit flows using natural language in a supported AI assistant, use the [Power Automate plugin](power-automate-plugin-external-tools.md).
 
 Get answers to frequently asked questions about Power Automate in general in [Power Automate FAQ](frequently-asked-questions.yml).
 
 ## Types of cloud flows
 
-If you're creating a cloud flow without Copilot, you can choose from three cloud flow types depending on what you want to automate:
+You can choose from three cloud flow types depending on what you want to automate:
 
 - **Automated cloud flow**: Create an automation that is triggered by an event such as the arrival of an email from a specific person, or a mention of your company in social media.
 - **Instant cloud flow**: Start an automation with the selection of a button.
 - **Scheduled cloud flow**: Start a scheduled automation such as daily data upload to SharePoint or a database.
-
-If you're using Copilot, your prompt determines the cloud flow type you should use&mdash;you don't need to figure this out for yourself.
 
 The following table describes the three types of cloud flows, when to use them, examples, and benefits.
 

@@ -6,6 +6,7 @@ contributors:
   - sbasi19
   - kewaiss
   - v-aangie
+  - cyrilanderson
 ms.service: power-automate
 ms.subservice: cloud-flow
 ms.topic: how-to
@@ -71,6 +72,5 @@ You can now select any of the flow templates listed to customize your team.
 
 ## Related information
 
-- [Create a cloud flow from a description](../create-cloud-flow-from-description.md#use-natural-language-to-flow-in-teams)
 - [Use team templates in the admin center](/MicrosoftTeams/get-started-with-teams-templates-in-the-admin-console)
-- [Create a team with a Teams templates](https://support.microsoft.com/office/create-a-team-with-team-templates-702a2977-e662-4038-bef5-bdf8ee47b17b)
+

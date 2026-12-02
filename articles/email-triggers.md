@@ -59,17 +59,14 @@ Although this tutorial sends a Teams message, you can similarly use any other ac
 
 # [New designer](#tab/new-designer)
 
-1. Ask Copilot to help finish creating your flow by typing the following prompt:
-
-    "When I receive an email, if the email contains the word 'lottery' in the subject, send me a Teams message about it and mark the email as Read."
-
-    :::image type="content" source="./media/email-triggers/copilot-lottery.png" alt-text="Screenshot of triggering a cloud flow based on an email's subject in Copilot.":::
-
-    Copilot generates a proposed flow based on your prompt.
-
-1. Review the connections and parameters on the designer.
-1. Revise, as needed, using the Copilot chat and the designer interface.
-1. When you are done, select **Save**.
+1. Select the **When a new email arrives (V3)** trigger and open its **Parameters** tab.
+1. Under **Advanced parameters**, add **Subject Filter** and enter **lottery**.
+1. Below the trigger, select the plus sign (**+**) to add an action.
+1. Search for **Microsoft Teams** and select **Post a message to myself**. If prompted, sign in to Teams.
+1. In the **Content** field, enter your message and add the **Subject** dynamic content from the email trigger.
+1. Add the Office 365 Outlook **Mark as read or unread (V3)** action after the Teams action.
+1. Set **Message Id** to the **Message Id** dynamic content from the trigger, and set **Mark as** to **Yes** to mark the email as read.
+1. Select **Save**. Test the flow with an email whose subject contains **lottery**, and confirm that you receive a Teams message and the email is marked as read.
 
 # [Classic designer](#tab/classic-designer)
 
@@ -89,6 +86,8 @@ Although this tutorial sends a Teams message, you can similarly use any other ac
 
 1. Enter the details for the Teams message you want to receive when you receive an email that matches the **Subject Filter** you specified earlier.
 
+1. Add the Office 365 Outlook **Mark as read or unread (V3)** action. Set **Message Id** to the trigger's **Message Id** dynamic content and **Mark as** to **Yes**.
+
 1. Select **Save**.
 
 Congratulations! You now receive a Teams message each time you receive an email that contains the word "lottery" in the subject.
@@ -101,14 +100,15 @@ In this tutorial, you create a cloud flow that sends a Teams message if any new 
 
 # [New designer](#tab/new-designer)
 
-1. Ask Copilot to create your flow by typing the following prompt:
+[!INCLUDE [sign-in-use-blank-select-email-trigger-and-inbox-folder](includes/sign-in-use-blank-select-email-trigger-and-inbox-folder.md)]
 
-    "When I receive an email from jake@contoso.com, send me a Teams message and mark the email as Read."
-
-    :::image type="content" source="./media/email-triggers/copilot-email.png" alt-text="Screenshot of triggering a cloud flow based on an email's sender in Copilot.":::
-
-1. Review the connections and parameters on the designer.
-1. Save the flow.
+1. Select the **When a new email arrives (V3)** trigger and open its **Parameters** tab.
+1. Under **Advanced parameters**, add **From** and enter the sender's email address, such as **jake@contoso.com**.
+1. Below the trigger, select the plus sign (**+**) and add the Microsoft Teams **Post a message to myself** action. If prompted, sign in to Teams.
+1. In the **Content** field, enter your message and add the email's **Subject** dynamic content.
+1. Add the Office 365 Outlook **Mark as read or unread (V3)** action after the Teams action.
+1. Set **Message Id** to the trigger's **Message Id** dynamic content, and set **Mark as** to **Yes**.
+1. Save the flow. Test it with an email from the specified sender, and confirm that you receive a Teams message and the email is marked as read.
 
 # [Classic designer](#tab/classic-designer)
 
@@ -126,6 +126,8 @@ In this tutorial, you create a cloud flow that sends a Teams message if any new 
 
 1. Enter the details for the Teams message you'd like to receive whenever a message arrives from the email address that you entered earlier.
 
+1. Add the Office 365 Outlook **Mark as read or unread (V3)** action. Set **Message Id** to the trigger's **Message Id** dynamic content and **Mark as** to **Yes**.
+
 1. Give your flow a name, and then save it by selecting **Create flow** at the top of the page.
 
 ---
@@ -139,19 +141,14 @@ If you have rules that route emails to different folders based on certain proper
 
 # [New designer](#tab/new-designer)
 
-1. Ask Copilot to create your flow by typing a request, such as:
+[!INCLUDE [sign-in-use-blank-select-email-trigger-and-inbox-folder](includes/sign-in-use-blank-select-email-trigger-and-inbox-folder.md)]
 
-    "When I receive an email in Sync Issues folder, send me a Teams message and mark the email as Read."
-
-    :::image type="content" source="./media/email-triggers/copilot-folder.png" alt-text="Screenshot of triggering a cloud flow when emails arrive in a specific folder in Copilot.":::
-
-1. Ensure the email trigger folder is selected. Copilot usually selects the folder, but if it doesn't, select it yourself.
-
-    :::image type="content" source="./media/email-triggers/copilot-parameters-folder.png" alt-text="Screenshot of a selected folder in Copilot.":::
-
-1. Save your flow. Your automation starts running.
-
-1. Test your flow by sending an email to the folder you specified.
+1. Select the **When a new email arrives (V3)** trigger and set **Folder** to the folder you want to monitor, such as **Sync Issues**.
+1. Below the trigger, select the plus sign (**+**) and add the Microsoft Teams **Post a message to myself** action. If prompted, sign in to Teams.
+1. In the **Content** field, enter your message and add the email's **Subject** dynamic content.
+1. Add the Office 365 Outlook **Mark as read or unread (V3)** action after the Teams action.
+1. Set **Message Id** to the trigger's **Message Id** dynamic content, and set **Mark as** to **Yes**.
+1. Save the flow. Test it with an email routed to the selected folder, and confirm that you receive a Teams message and the email is marked as read.
 
 # [Classic designer](#tab/classic-designer)
 

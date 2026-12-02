@@ -1,7 +1,7 @@
 ---
 title: Customize or format date and time values in a flow
 description: Learn how to customize or format date and time values in a Power Automate flow.
-author: kisubedi
+author: matow
 ms.service: power-automate
 ms.subservice: cloud-flow
 ms.topic: how-to
@@ -15,6 +15,7 @@ contributors:
  - kisubedi
  - v-aangie
  - aartig13
+ - cyrilanderson
 ms.contributors:
  - anaggar
 ---
@@ -165,6 +166,5 @@ For more information on the date and time function, select the following article
 
 - [Convert a time zone](convert-time-zone.md)
 - [formatDateTime function reference](/azure/logic-apps/workflow-definition-language-functions-reference#formatdatetime)
-- [Format dates by examples](format-data-by-examples.md#format-dates-by-examples)
 - [Training: Introduction to expressions in Power Automate (module)](/training/modules/introduction-expressions/)
 

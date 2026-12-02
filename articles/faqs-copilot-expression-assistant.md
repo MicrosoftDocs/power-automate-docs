@@ -6,7 +6,7 @@ ms.custom:
   - responsible-ai-faqs
 ms.topic: faq
 author: ksubedi
-ms.author: kisubedi
+ms.author: matow
 ms.reviewer: cyanderson
 ---
 
@@ -44,6 +44,6 @@ It needs a descriptive name when you want to reference dynamic content in the ex
 
 ## Related information
 
-[Create, update, and fix expressions with Copilot expression assistant (preview)](expressions-copilot.md)
+- [Create, update, and fix expressions with Copilot expression assistant (preview)](expressions-copilot.md)
 
 [!INCLUDE[footer-include](./includes/footer-banner.md)]

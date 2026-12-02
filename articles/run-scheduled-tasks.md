@@ -16,8 +16,6 @@ ms.subservice: cloud-flow
 ms.topic: how-to
 ms.date: 09/16/2026
 ms.update-cycle: 180-days
-ms.custom: copilot-scenario-highlight
-ms.collection: bap-ai-copilot
 search.audienceType: 
   - flowmaker
   - enduser
@@ -32,51 +30,7 @@ Create a cloud flow that performs one or more tasks such as sending a report in 
 
 ## Create a scheduled cloud flow
 
-You can create a scheduled cloud flow using natural language in Copilot, or create it from scratch. If you have access to Copilot, select the **Using copilot** tab to create your flow. If you don't have access to Copilot, select the **Without copilot** tab.
-
-# [Using copilot](#tab/using-copilot)
-
-You can ask Copilot to create a scheduled cloud flow.
-
-1. Sign in to [Power Automate](https://make.powerautomate.com).
-1. On the navigation pane to the left, make sure that **Home** is selected.
-1. Select **Create with Copilot**.
-1. In the text field, type the following prompt:
-
-    ```copilot-prompt
-    Create a flow that runs Monday every week starting next week, which sends an email to contoso@gmail.com that their MPR doc is due.**
-    ```
-
-1. Select the submit (paper airplane) icon button to continue.
-
-    :::image type="content" source="./media/run-scheduled-tasks/copilot-generate.png" alt-text="Screenshot of a prompt to create a scheduled flow.":::
-
-1. Copilot generates a flow based on your prompt. You can review the generated flow and make any necessary adjustments. If you're satisfied with the suggested flow, select **Keep it and continue**.
-
-    :::image type="content" source="./media/run-scheduled-tasks/copilot-generate-keep-it.png" alt-text="Screenshot of Copilot's suggested flow with a Recurrence trigger and Send an email action, with Keep it and continue highlighted.":::
-
-1. Review the connected apps and services on the **Step 2 of 2: Make sure everything's ready** screen. A green checkmark means the connection is ready to go.
-
-    If you don't have a green checkmark, select the connection to set it up.
-
-1. Select **Save**.
-
-## Use Copilot to configure actions
-
-1. In the designer, select **Copilot**.
-1. In the Copilot panel, ask Copilot to make changes to your scheduled flow. For example, you can enter the following prompt:
-
-    ```copilot-prompt
-    Change the interval from every week to 2 weeks.
-    ```
-
-    After Copilot generates a response, it confirms that it made the update successfully. If you change your mind, select **Undo** to revert the changes.
-
-    :::image type="content" source="./media/run-scheduled-tasks/copilot-designer-prompt.png" alt-text="Screenshot of the Copilot pane confirming the recurrence trigger was updated to run every two weeks.":::
-
-1. If you're not using Copilot to configure your actions, go to [Configure cloud flow triggers and actions](#configure-cloud-flow-triggers-and-actions).
-
-# [Without copilot](#tab/without-copilot)  
+Create a scheduled cloud flow from blank, then configure its **Recurrence** trigger and actions in the designer.
 
 1. Sign in to [Power Automate](https://make.powerautomate.com).
 1. Select **My flows** and then select the **Cloud flows** tab if not already selected.
@@ -91,8 +45,6 @@ You can ask Copilot to create a scheduled cloud flow.
     :::image type="content" source="media/run-scheduled-tasks/select-recurrence-aa.png" alt-text="Screenshot of the options to set up a scheduled flow.":::
 
 1. Go to [Configure cloud flow triggers and actions](#configure-cloud-flow-triggers-and-actions).
-
----
 
 ## Configure cloud flow triggers and actions
 
@@ -129,6 +81,19 @@ You can ask Copilot to create a scheduled cloud flow.
     If you run a flow on the month frequency, the flow runs on the same date each month.
 
 1. Add the action or actions that you want the flow to take, as described in [Create a cloud flow from scratch](get-started-logic-flow.md).
+
+### Example: Send a reminder every Monday
+
+To send a weekly email reminder starting next week, configure the flow as follows. You need an Office 365 Outlook account and a connection to Office 365 Outlook.
+
+1. On the **Recurrence** trigger, set **Interval** to **1** and **Frequency** to **Week**.
+1. Select your **Time zone** and set **Start time** to next Monday at the time you want the reminder to begin.
+1. Set **On these days** to **Monday** and choose the hours and minutes when the flow should run.
+1. Below the trigger, add the Office 365 Outlook **Send an email (V2)** action. If prompted, sign in to create the connection.
+1. Set **To** to the recipient's email address, **Subject** to **MPR document reminder**, and **Body** to **Your MPR document is due.**
+1. Select **Save**, then [test your flow](get-started-with-cloud-flows.md#test-your-cloud-flow).
+
+To change the reminder to every two weeks, edit the **Recurrence** trigger and set **Interval** to **2**. Save the flow after changing the schedule.
 
 ## Related information
 

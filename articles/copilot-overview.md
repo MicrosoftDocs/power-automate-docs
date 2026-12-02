@@ -23,15 +23,15 @@ ai-usage: ai-assisted
 
 # Copilot in Power Automate
 
-Copilot in Power Automate helps you adopt automation and transform your processes. It uses the instructions you give in natural language to suggest solutions that achieve your goals. Copilot guides you through the entire creation process.
+Copilot features and integrations in Power Automate help you adopt automation, analyze processes, and work with flows using natural language.
 
 Use the following sections to learn how to use Copilot features in Power Automate.
 
-## Copilot in cloud flows
+## Copilot integrations for cloud flows
 
-Copilot in cloud flows helps you create automation that streamlines your workflow. Use natural language to describe what you need through multiple steps of conversation.
+Use the Power Automate plugin in a supported AI assistant to create and edit cloud flows using natural language. You can also integrate cloud flows with Microsoft Copilot Studio agents.
 
-- [Create a cloud flow using Copilot](create-cloud-flow-using-copilot.md#create-a-cloud-flow-using-copilot)
+- [Power Automate plugin for AI assistants](power-automate-plugin-external-tools.md)
 - [Call Microsoft Copilot Studio agents from Power Automate](call-copilot-studio-agent.md)
 - [Get contextual help with flows from the Microsoft Copilot Studio bot](contextual-help-bot.md)
 - [Use flows as plugins in Copilot for Microsoft 365 (preview)](flow-plugins-m365.md)
@@ -61,12 +61,6 @@ Copilot in automation center enables makers, business analysts, and members of t
 - [Copilot](automation-center-overview.md#copilot)
 - [Use Copilot to analyze automation activity and ask product questions](automation-center-copilot.md)
 
-## Enable or disable Copilot in Power Automate
-
-If a region has GPUs (UK, Australia, US, India), Microsoft turns on Copilot by default. In this scenario, an admin needs to contact support and they use a PowerShell script to turn it off only at tenant level. Environment level support isn't available. If a region doesn't have GPUs (everywhere else except sovereign clouds), Microsoft turns on Copilot by default by toggling on the cross-geo data sharing. In this scenario, if you want to disable Copilot, you can toggle off the cross-geo data sharing in Power Platform admin center at the tenant level.
-
-Learn more in [Availability by region](regions-overview.md#region-availability-for-power-automate-cloud-flows-with-copilot).
-
 ## Next step
 
 > [!div class="nextstepaction"]
@@ -76,4 +70,3 @@ Learn more in [Availability by region](regions-overview.md#region-availability-f
 
 - [Responsible AI FAQs for Power Automate](responsible-ai-overview.md)
 - [Explore the cloud flows designer](flows-designer.md)
-- [Troubleshoot in Copilot](fix-flow-failures.md#troubleshoot-in-copilot)
