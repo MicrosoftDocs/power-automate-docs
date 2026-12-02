@@ -39,18 +39,11 @@ To create a new cloud flow, follow these steps:
 
 1. Sign in to [Power Automate](https://make.powerautomate.com).
 1. On the navigation pane to the left, select **Create**.
-1. Select one of the [types of cloud flows](overview-cloud.md#types-of-cloud-flows) in **Start from Blank**: **Automated cloud flow**, **Instant cloud flow**, **Scheduled cloud flow**, or **Describe it to design it**.
+1. Select one of the [types of cloud flows](overview-cloud.md#types-of-cloud-flows) in **Start from Blank**: **Automated cloud flow**, **Instant cloud flow**, or **Scheduled cloud flow**.
 
-    :::image type="content" source="./media/data-operations/start-from-blank.png" alt-text="Screenshot of the Start from blank tiles.":::
+1. Follow the instructions for your selected flow type, and then select **Create**.
 
-1. For **Automated cloud flow**, **Instant cloud flow**, and **Scheduled cloud flow**, follow the instructions and select **Create**.
-
-1. For **Describe it to design it**:
-    1. Enter a description of the flow you want to create and select **Submit**, or select from the AI-generated suggested flow descriptions.
-    1. If you're satisfied with the suggested flow, select **Keep it and continue**.
-    1. Review your connected apps and services, and then select **Create flow**.
-
-        The flow opens in the designer.
+    The flow opens in the designer.
 
 ### Select an existing cloud flow
 

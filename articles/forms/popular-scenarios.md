@@ -33,19 +33,14 @@ Turn on email notifications for the form's owners in your form settings. If you 
 
 # [New designer](#tab/new-designer)
 
-1. Ask Copilot to create your flow by typing the following prompt:
-
-    "When a new MS Forms response is submitted, send an email"
-
-    Power Automate returns a suggested flow that corresponds to what you entered.
-
-    :::image type="content" source="../media/forms/copilot-ms-forms.png" alt-text="Screenshot of a prompt to send an email in Copilot.":::
-
-1. Select **Next**.
-1. Review the connections and select **Create flow** to land on the designer.
-1. On the designer, provide the missing fields in the **Send an email** action if Copilot didn't automatically populate it for you.
-
-    :::image type="content" source="../media/forms/copilot-missing-fields.png" alt-text="Screenshot of populating fields to send an email action in Copilot.":::
+1. Sign in to [Power Automate](https://make.powerautomate.com), then select **Create** > **Automated cloud flow**.
+1. Enter a flow name and select the Microsoft Forms **When a new response is submitted** trigger, then select **Create**.
+1. On the trigger's **Parameters** tab, select your form in **Form Id**. If prompted, sign in to Microsoft Forms.
+1. Below the trigger, select the plus sign (**+**) and add the Microsoft Forms **Get response details** action.
+1. Set **Form Id** to the same form, and set **Response Id** to the **Response Id** dynamic content from the trigger.
+1. Add the Office 365 Outlook **Send an email (V2)** action. If prompted, sign in to Outlook.
+1. Enter the recipients in **To**, and enter a **Subject** and **Body**. Add dynamic content from **Get response details** to include answers from the form.
+1. Save the flow, submit a test response to the form, and confirm that the email contains the response details.
 
 # [Classic designer](#tab/classic-designer)
 
@@ -76,19 +71,13 @@ Turn on email receipts for respondents in your form settings. If you want to cus
 
 # [New designer](#tab/new-designer)
 
-1. Ask Copilot to create your flow by typing the following prompt:
+1. Follow the new designer steps in [Send an email when there's a new form response](#send-an-email-when-theres-a-new-form-response).
+1. In the **Send an email (V2)** action, set **To** to the **Responders' Email** dynamic content from **Get response details**.
+1. Enter the **Subject** and **Body**, including the form answers from **Get response details**.
+1. Save the flow, submit a test response, and confirm that the responder receives the email.
 
-    **Send email to the responder along with their response**
-
-    Copilot tries configuring most of the parameters in the email action, as in the following example:
-
-    :::image type="content" source="../media/forms/copilot-email-parameters.png" alt-text="Screenshot of an Outlook send email action Parameters tab in Copilot.":::
-
-1. Fill in the rest of the parameters in the email action (Email body).
-
-    :::image type="content" source="../media/forms/copilot-email-body.png" alt-text="Screenshot of an Outlook send email action email body in Copilot.":::
-
-1. Save the flow.
+> [!NOTE]
+> For anonymous forms, collect an email address in a form question and use that answer instead of **Responders' Email**.
 
 # [Classic designer](#tab/classic-designer)
 
@@ -100,29 +89,18 @@ Follow the steps to [send an email when there's a new form response](#send-an-em
 
 ## Send an approval request with the form details
 
-In this example, start with another prebuilt template and customize it to create a vacation approval request.
+In this example, create a vacation approval request. Build the flow in the new designer, or customize a prebuilt template in the classic designer.
 
 # [New designer](#tab/new-designer)
 
-[!INCLUDE [cc-beta-prerelease-disclaimer](../includes/cc-beta-prerelease-disclaimer.md)]
-
-1. Search for **Microsoft Forms** in the [Power Automate template gallery](https://make.powerautomate.com/templates/) and select the template named **Send form responses for approval**.
-1. Sign in to or create the connectors, as needed, and select **Continue**.
-1. Ask Copilot to create your flow by typing the following prompt:
-
-    **when a new response is submitted, start an approval with megan@contoso.com and if it succeeds, send email to the responder**
-
-    Power Automate returns a suggested flow that corresponds to what you entered.
-
-    :::image type="content" source="../media/forms/copilot-approval.png" alt-text="Screenshot of a flow to start an approval request with Copilot.":::
-
-1. Select **Next**.
-1. Review the connections and select **Create flow** to land on the designer.
-1. On the designer, provide the form ID, approver's email, and configure the email action.
-
-    :::image type="content" source="../media/forms/copilot-approval-parameters.png" alt-text="Screenshot of configuring the email action with Copilot.":::
-
-1. Save your flow.
+1. Create an automated cloud flow with the Microsoft Forms **When a new response is submitted** trigger and **Get response details** action, following the first five new designer steps in [Send an email when there's a new form response](#send-an-email-when-theres-a-new-form-response).
+1. After **Get response details**, add the Approvals **Start and wait for an approval** action.
+1. Set **Approval type** to **Approve/Reject - First to respond**, enter a **Title**, and enter the approver's email address in **Assigned to**.
+1. In **Details**, add the form answers from **Get response details**.
+1. Add a **Condition** action after the approval. Compare the approval's **Outcome** dynamic content with **Approve** using **is equal to**.
+1. In the **True** branch, add Office 365 Outlook **Send an email (V2)**. Set **To** to **Responders' Email** from **Get response details**, and enter a subject and body confirming the approval.
+1. In the **False** branch, add another **Send an email (V2)** action addressed to the responder, with a subject and body explaining that the request was rejected.
+1. Save and test the flow by submitting a form response. Test both approval and rejection, and verify the email sent to the responder.
 
 # [Classic designer](#tab/classic-designer)
 
@@ -167,19 +145,15 @@ In this example, you create a flow from blank. Continuing with the scenario from
 
 # [New designer](#tab/new-designer)
 
-1. Create an Excel sheet if it doesn't already exist.
-1. From within the designer, ask copilot to create your flow by typing the following prompt:
+1. Create an Excel workbook stored in OneDrive for Business or SharePoint. Add a table with columns for the employee's name, vacation start date, and return date. Save and close the workbook.
+1. Create an automated cloud flow with the Microsoft Forms **When a new response is submitted** trigger and **Get response details** action, following the first five new designer steps in [Send an email when there's a new form response](#send-an-email-when-theres-a-new-form-response).
+1. Add the Office 365 Users **Get user profile (V2)** action. Set **User (UPN)** to **Responders' Email** from **Get response details**.
+1. Add the Excel Online (Business) **Add a row into a table** action.
+1. Select the **Location**, **Document Library**, **File**, and **Table** for your workbook.
+1. Map the name column to **Display Name** from **Get user profile (V2)**. Map the vacation date columns to the corresponding answers from **Get response details**.
+1. Save the flow, submit a test form response, and confirm that a row is added to the table.
 
-    **If approved, add the forms response to excel sheet**
-
-    Power Automate returns a suggested flow that corresponds to what you entered.
-
-    :::image type="content" source="../media/forms/copilot-pane-approval.png" alt-text="Screenshot of a prompt to create an approval request in Copilot.":::
-
-1. Choose the Excel sheet that you want to use.
-1. In the respective column fields, choose the response token from the Microsoft Forms trigger.
-
-    For example, choose the **vacation start** token in the **Vacation start** field of the Excel action.
+To record only approved requests, add the Excel action in the **True** branch of the approval condition described in [Send an approval request with the form details](#send-an-approval-request-with-the-form-details).
 
 # [Classic designer](#tab/classic-designer)
 

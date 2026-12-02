@@ -26,18 +26,15 @@ Power Automate has two flow designers. This article explains the differences, wh
 ### New designer
 
 - Vertical top-to-bottom card layout.
-- Gray/white header with a Copilot panel on the right side.
+- Gray/white header.
 - Actions appear as larger cards with expandable sections.
 - The **+** button appears between actions to insert new steps.
 - Condition branches stack vertically.
-- A Copilot chat panel is visible (or can be toggled) on the right side of the canvas.
 
 > [!TIP]
 > Not sure which designer you're in? Look at the top-right corner. If there's a toggle enabled that says **New designer**, you're in the new designer.
 
 ## What the new designer does better
-
-**Copilot integration**: The new designer includes an AI assistant panel that helps you build and modify flows using natural language. You can describe what you want ("send an approval when a new file is uploaded") and get a starting flow. Find tips on getting the best results in [Get the most from Copilot in Power Automate designer](copilot-cloud-flows-tips.md).
 
 **Modern action cards**: Actions display more information at a glance. You can get input values, dynamic content references, and configuration status without selecting each action.
 
@@ -128,7 +125,6 @@ If the classic designer works for you today, you don't need to switch immediatel
 
 ## Related information
 
-- [Get the most from Copilot in Power Automate designer](copilot-cloud-flows-tips.md)
 - [Troubleshoot cloud flow errors](troubleshoot-flow-errors.md)
 - [Expression cookbook for cloud flows](expression-cookbook.md)
 - [Cloud flow designer overview](/power-automate/flows-designer)

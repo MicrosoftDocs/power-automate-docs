@@ -33,7 +33,7 @@ You need a Power Platform environment for Copilot in Process Mining.
 
 > [!NOTE]
 > - If you still don’t see the Copilot experience, contact your admin. An admin can turn the Copilot feature off or on in the Power Platform admin center.
-> - In some geographic regions outside United States, Australia, and United Kingdom, an admin needs to turn on the cross geo calls to enable Copilot. More information: [Region availability for Power Automate cloud flows with Copilot](regions-overview.md#region-availability-for-power-automate-cloud-flows-with-copilot).
+> - In some geographic regions outside United States, Australia, and United Kingdom, an admin needs to turn on the cross geo calls to enable Copilot. More information: [Enable copilots and generative AI features](/power-platform/admin/geographical-availability-copilot).
 
 ## Copilot in Process Mining analysis
 
@@ -93,8 +93,6 @@ Copilot in the Process Mining desktop app leverages knowledge of the open proces
 ## How to write a good prompt
 
 For more general information about writing prompts with generative AI, go to [The art of the prompt: How to get the best out of generative AI](https://news.microsoft.com/source/features/ai/the-art-of-the-prompt-how-to-get-the-best-out-of-generative-ai/).
-
-For general information about writing prompts in Power Automate, go to [How to write a good prompt](create-cloud-flow-using-copilot.md#how-to-write-a-good-prompt).
 
 Copilot in the Process Mining desktop app has access to process statistics for top items for activities, edges, and variants. You can ask questions related to your statistics and Copilot can answer with correct data. When asking about statistical properties, Copilot has access to information about frequency (activity, edge counts, and case counts), durations (total and average), and rework statistics.
 

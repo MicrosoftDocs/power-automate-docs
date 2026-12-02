@@ -7,7 +7,7 @@ ms.custom:
   - responsible-ai-faqs
 ms.topic: faq
 author: kisubedi
-ms.author: kisubedi
+ms.author: matow
 ms.reviewer: cyanderson
 ms.collection: bap-ai-copilot
 ---
@@ -18,8 +18,6 @@ ms.collection: bap-ai-copilot
 
 [!INCLUDE[responsible-ai-features](./includes/responsible-ai-features.md)]
 
-- [Create your first cloud flow using Copilot](create-cloud-flow-using-copilot.md)
-- [FAQ for Copilot in cloud flows](faqs-copilot.md)
 - [Create, update, and fix expressions with Copilot expression assistant (preview)](expressions-copilot.md)
 - [FAQ for Copilot expression assistant](faqs-copilot-expression-assistant.md)
 - [Create generative actions in cloud flows (preview)](create-generative-actions.md)

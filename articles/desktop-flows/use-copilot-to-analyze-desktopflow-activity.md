@@ -198,9 +198,7 @@ The following list contains known limitations of the copilot in desktop flow act
 
 ## Related information
 
-- [Create your first cloud flow using Copilot](../create-cloud-flow-using-copilot.md)
 - [FAQ for Copilot in desktop flow activity](../faqs-copilot-automation-activity.md)
-- [FAQ for Copilot in cloud flows](../faqs-copilot.md)
 - [FAQ for Copilot in Power Automate Process Mining](../faqs-copilot-in-process-mining.md)
 - [FAQ for Copilot data security and privacy in Microsoft Power Platform](/power-platform/faqs-copilot-data-security-privacy)
 

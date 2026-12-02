@@ -8,7 +8,7 @@ ms.subservice: cloud-flow
 ms.topic: how-to
 ms.date: 01/16/2026
 ms.update-cycle: 180-days
-ms.author: kisubedi
+ms.author: matow
 ms.reviewer: cyanderson
 search.audienceType:
   - flowmaker
@@ -41,7 +41,7 @@ You can use HTML to beautify your email. Following are two options that you can 
 
 [!INCLUDE [cc-beta-prerelease-disclaimer](./includes/cc-beta-prerelease-disclaimer.md)]
 
-In the Edit with Copilot designer, you can simply format the email body with rich controls like bold, italics, headers, and more.
+In the new designer, select the **Send an email (V2)** action and use the rich text controls in the **Body** field to format the email with bold, italics, headers, and more.
 
 :::image type="content" source="./media/email/copilot-format.png" alt-text="Screenshot of the formatting options in the body.":::
 

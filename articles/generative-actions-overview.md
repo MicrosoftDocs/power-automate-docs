@@ -49,10 +49,7 @@ To create a generative action, you start in cloud flows designer.
         - Automated cloud flow
         - Instant cloud flow
         - Scheduled cloud flow
-        - Describe it to design it
         - Desktop flow
-
-          :::image type="content" source="media/create-generative-actions/start-from-blank.png" alt-text="Screenshot of the create page in Power Automate":::
 
         Or
 
@@ -61,7 +58,6 @@ To create a generative action, you start in cloud flows designer.
         - Automated cloud flow
         - Instant cloud flow
         - Scheduled cloud flow
-        - Describe it to design it
         - Desktop flow
 
 1. Give your flow a name, select a trigger, or follow the directions to build a flow.
