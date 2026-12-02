@@ -27,7 +27,7 @@ ms.custom:
 
 # Troubleshoot a cloud flow
 
-This article explains how to troubleshoot failed Power Automate cloud flows. It covers identifying specific flow runs, using repair tips emails, finding the error in run history, and fixing authentication, Conditional Access, action configuration, and transient failures. In the new designer, you can also find and fix errors by using Copilot. To learn more, see the video in the [Troubleshoot in Copilot](#troubleshoot-in-copilot) section.
+This article explains how to troubleshoot failed Power Automate cloud flows. It covers identifying specific flow runs, using repair tips emails, finding the error in run history, and fixing authentication, Conditional Access, action configuration, and transient failures.
 
 ## Identify specific flow runs
 
@@ -125,22 +125,6 @@ Additionally, if a CA policy includes a [Terms of Use](/entra/identity/condition
 After updating policies, affected users must sign out and sign back in for the changes to take effect.
 
 For more information, see [Conditional Access and multifactor authentication in Power Automate](/troubleshoot/power-platform/power-automate/administration/conditional-access-and-multi-factor-authentication-in-flow).
-
-## Troubleshoot in Copilot
-
-The troubleshoot in Copilot feature in Power Automate helps you identify and resolve errors that might occur during the testing of cloud flows or when reviewing flow run history. Use this Copilot feature when the new designer experience is enabled.
-
-Learn how to troubleshoot cloud flow errors with Copilot in this quick video:</br>
-</br>
-
-> [!VIDEO 040bad79-4775-4fd7-90d9-bc13368d0473]
-
-The troubleshoot in Copilot feature provides a human-readable summary of the error and, when possible, suggests a solution to correct the error.
-
-> [!NOTE]
-> The troubleshoot in Copilot feature might not work in all scenarios. It’s continuously learning and improving over time, which means its ability to assist users and resolve issues only gets better. This feature is a great example of how AI and machine learning can be leveraged to improve your experience and productivity.
-
-:::image type="content" source="./media/fix-flow-failures/troubleshoot-copilot.png" alt-text="Screenshot of Copilot explaining a BadRequest error in a failed Teams 'Post message in a chat or channel' action due to an invalid recipient.":::
 
 ## Action configuration
 

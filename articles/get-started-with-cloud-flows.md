@@ -13,13 +13,11 @@ ms.date: 11/16/2026
 ms.update-cycle: 180-days
 ms.author: matow
 ms.reviewer: cyanderson
-ms.custom: copilot-scenario-highlight
 search.audienceType:
   - flowmaker
   - enduser
 ms.collection:
   - get-started
-  - bap-ai-copilot
 ---
 
 # Tutorial: Get started with cloud flows
@@ -28,7 +26,7 @@ In this article, you create a cloud flow, test it, and then run it. The complete
 
 ## Create a cloud flow
 
-You can [create a cloud flow](overview-cloud.md#options-to-create-cloud-flows) using natural language in Copilot, or create it without Copilot. If you have access to Copilot, select the **Using copilot** tab to create your flow. If you want to create a cloud flow without Copilot, select the **Without copilot** tab.
+You can [create a cloud flow](overview-cloud.md#options-to-create-cloud-flows) from blank or start from a template. In this tutorial, you start from blank and configure the trigger and action in the designer.
 
 The example in this tutorial creates a scheduled flow. You can use similar steps to create other types of flows. Learn about the types of cloud flows, when to use them, examples, and benefits in [Types of cloud flows](overview-cloud.md#types-of-cloud-flows).
 
@@ -36,7 +34,7 @@ The example in this tutorial creates a scheduled flow. You can use similar steps
 1. On the navigation menu to the left, select **Create**.
 1. Under **Start from blank**, select **Scheduled cloud flow**.
 
-   :::image type="content" source="media/get-started-with-cloud-flows/start-from-blank.png" alt-text="Screenshot of the Copilot interface showing the Keep it and continue button.":::
+   :::image type="content" source="media/get-started-with-cloud-flows/start-from-blank.png" alt-text="Screenshot of the Start from blank options with Scheduled cloud flow selected.":::
 
 1. In the **Flow name** field, enter a name for your flow. The name used in this tutorial is *Newsletter*.
 1. In the **Starting** field, select the calendar icon and then select **6/1/25** at **12:00 AM**.

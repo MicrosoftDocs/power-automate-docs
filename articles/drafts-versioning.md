@@ -6,11 +6,12 @@ author: ChrisGarty
 contributors:
   - ChrisGarty
   - v-aangie
+  - cyrilanderson
 ms.service: power-automate
 ms.subservice: cloud-flow
 ms.topic: article
 ms.date: 03/20/2026
-ms.author: kisubedi
+ms.author: matow
 ms.reviewer: cyanderson
 search.audienceType: 
   - flowmaker
@@ -120,10 +121,6 @@ Timestamps are used to differentiate between versions. There's a GUID identifier
 Not at this time.
 
 ### Can a summary of the version changes show in the version history cards?
-
-Not at this time.
-
-### Can copilot summarize the changes made to a flow over a certain time period?
 
 Not at this time.
 

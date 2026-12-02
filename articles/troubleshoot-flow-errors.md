@@ -132,7 +132,6 @@ The following table contains quick references for error messages you might encou
 
 - [Fix connection failures in cloud flows](fix-connection-failures.md)
 - [Cloud flow error code reference](error-reference.md)
-- [Get the most from Copilot in Power Automate designer](copilot-cloud-flows-tips.md)
 - [Expression cookbook for cloud flows](expression-cookbook.md)
 - [Power Automate Community Forums](https://powerusers.microsoft.com/t5/Building-Flows/bd-p/BuildingFlows)
 

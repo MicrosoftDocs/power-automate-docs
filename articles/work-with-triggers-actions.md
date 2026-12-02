@@ -30,7 +30,7 @@ A *trigger* is an event that starts a cloud flow. It defines the conditions unde
 - Learn more about [triggers](triggers-introduction.md)
 - Learn more about [actions](actions-introduction.md)
 
-If you're using Copilot to create your flow, Copilot automatically chooses the appropriate cloud flow type and trigger for you based on your description. If you're creating a flow without Copilot, you need to make these choices on your own.
+Choose the cloud flow type and trigger that match the event or schedule you want to automate.
 
 ## Replace the trigger in an existing cloud flow
 

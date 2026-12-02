@@ -28,30 +28,24 @@ ms.collection: bap-ai-copilot
 
 The [cloud flows](overview-cloud.md) designer is where you build and test cloud flows. This article provides an overview of the designer's features and capabilities.
 
-Here's an annotated screenshot of the designer to help you get started.
-
-:::image type="content" source="media/flows-designer/designer-overview-numbers-borders.png" alt-text="Screenshot of the cloud flows designer with Copilot." lightbox="media/flows-designer/designer-overview-numbers-borders.png":::
-
-Legend:
+The designer includes the following components:
 
 1. **Left arrow button**: Go back to the previous page.
 1. **Flow name**: The name of your flow, which you can edit at any time. To do this, select the flow name, enter a new name, and then select **Save** on the command bar.
 1. [**Undo and Redo buttons**](#undo-and-redo): Reverse or reinstate modifications you made to the flow.
-1. [**Send feedback button**](#send-feedback): *(New designer only)* Send us feedback about your flow creation experience or general comments about the AI-powered designer.
+1. [**Send feedback button**](#send-feedback): *(New designer only)* Send us feedback about your flow creation experience or general comments about the designer.
 
     (*Classic designer only*) Select the smiley face icon in the title bar.
 
 1. [**Flow checker button**](error-checker.md): Check your flow for errors.
 1. [**Save button**](#save-button): Save your flow.
 1. [**Test button**](#test-button): Test your flow to make sure that it works as you intended.
-1. [**Copilot button**](create-cloud-flow-using-copilot.md): *(New designer only)* Show or hide the Copilot pane. The Copilot pane appears by default when the AI-powered designer opens.
 1. **New designer toggle**: Switch between the new designer and the classic designer. Learn more in [Identify differences between the new designer and the classic designer](#identify-differences-between-the-new-designer-and-the-classic-designer).
 1. **Action/trigger name**: *(New designer only)* The action or trigger card that is selected in your flow in the center of the page (the [canvas](#canvas)).
 1. [**More commands button**](#more-commands): *(New designer only)* Add a note to the selected card, *pin* an action, or delete the card. There are two ways to pin an action. Learn more in [View two action panes simultaneously](#view-two-action-panes-simultaneously).
 1. **Collapse button**: *(New designer only)* Hide the pane. When the pane is collapsed, the **Expand** button (**>>**) appears in the upper-right corner. Select it to show the pane again.
-1. [**Configuration pane**](#configuration-pane): *(New designer only)* After you select a card to configure on the [canvas](#canvas), the configuration pane opens on the left side of the AI-powered designer.
+1. [**Configuration pane**](#configuration-pane): *(New designer only)* After you select a card to configure on the [canvas](#canvas), the configuration pane opens on the left side of the designer.
 1. [**Canvas**](#canvas): The canvas is where you build your flow.
-1. [**Copilot pane**](create-cloud-flow-using-copilot.md): *(New designer only)* Copilot stays with you during your entire editing journey. It can help you update and make changes to your flow based on your conversational-style prompt. It can also help answer flow-related and product-related questions.
 
 ## Save a solution-aware flow draft and then publish it
 
@@ -194,7 +188,7 @@ For easy navigation, drag your flow on the canvas. Depending on the selected lay
 
 ### Drop zones
 
-The [canvas](#canvas) contains AI-powered designer drop zones to help you easily drag cloud flow actions. Blue dashed lines represent the drop zones.
+The [canvas](#canvas) contains drop zones to help you easily drag cloud flow actions. Blue dashed lines represent the drop zones.
 
 :::image type="content" source="media/flows-designer/drop-zone.png" alt-text="Screenshot of an action card and a drop-zone.":::
 
@@ -289,7 +283,7 @@ You can now fix errors on this copy of the flow and save it. If you don't save t
 
 ## Limitations and known issues in the new designer
 
-The new Power Automate designer is the recommended way to author cloud flows. It includes major improvements such as [versioning](drafts-versioning.md) and Copilot assistance. However, you can't yet open some flows in the new designer.
+The new Power Automate designer is the recommended way to author cloud flows. It includes major improvements such as [versioning](drafts-versioning.md). However, you can't yet open some flows in the new designer.
 
 - Flows with the following triggers:
   - **When a flow is run from business process flow** in the Microsoft Dataverse connector
@@ -332,9 +326,7 @@ Yes, once the issues noted here are resolved and the new cloud flows designer ca
 ## Next step
 
 > [!div class="nextstepaction"]
-> [Create your first cloud flow using Copilot](create-cloud-flow-using-copilot.md)
-> <br/>Or<br/>
-> [Create your first cloud flow without Copilot](create-cloud-flow-without-copilot.md)
+> [Create your first cloud flow](create-cloud-flow-without-copilot.md)
 
 ## Related information
 

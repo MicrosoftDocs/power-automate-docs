@@ -30,19 +30,12 @@ Power Automate helps you optimize business processes across your organization an
 
 The Power Automate home page offers various options for creating your own flows and learning about the key features for Power Automate. You can get a quick sense of what's possible and how Power Automate can help your business.
 
-If your organization has AI enabled, the home page also includes Copilot features.
-
-To learn more, select the links following the screenshot.
-
-:::image type="content" source="media/getting-started/home-full-numbers.png" alt-text="Screenshot of the new look of the home screen.":::
-
-Legend:
+Use the following sections to explore the home page:
 
 1. [Left navigation pane](#1--left-navigation-pane)
 1. [Search](#2--search)
 1. [Environment information and settings](#3--environment-information-and-settings)
-1. [AI Copilot](#4---ai-copilot)
-1. [Learning tools and more](#5--learning-tools-and-more)
+1. [Learning tools and more](#4--learning-tools-and-more)
 
 ## 1 – Left navigation pane
 
@@ -54,7 +47,7 @@ Legend:
 
 1. **Home**: Takes you to the Power Automate home page.
 
-1. **Create**: Create flows by using Copilot, templates, or build your own.
+1. **Create**: Create flows from templates or build your own.
 
 1. **Templates**: View and search for templates you can use to create flows.
 
@@ -195,15 +188,7 @@ Here are some examples of what you can find with the help feature:
 - Access the Power Automate Community, where you can share information with users in other organizations.
 - Get announcements on the newest features in the Power Automate blog.
 
-## 4 - AI Copilot
-
-If your organization has AI enabled, you see **Start building your flow with Copilot** on the Power Automate Home screen.
-
-:::image type="content" source="media/getting-started/copilot.png" alt-text="Screenshot of Copilot field.":::
-
-Learn more in [Create your first cloud flow using Copilot](create-cloud-flow-using-copilot.md).
-
-## 5 – Learning tools and more
+## 4 – Learning tools and more
 
 The Home page gives you access to learning tools, videos, community forums, and more. Scroll down the screen to view all the product related tools.
 

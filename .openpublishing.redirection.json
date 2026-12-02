@@ -1,6 +1,36 @@
 {
   "redirections": [
     {
+      "source_path": "articles/format-data-by-examples.md",
+      "redirect_url": "/power-platform/important-changes-coming#deprecation-of-the-format-data-by-examples-feature-in-power-automate",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "articles/create-cloud-flow-using-copilot.md",
+      "redirect_url": "/power-platform/important-changes-coming#retirement-of-copilot-in-the-designer-for-cloud-flows-and-agent-flows",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "articles/create-cloud-flow-from-description.md",
+      "redirect_url": "/power-platform/important-changes-coming#retirement-of-describe-it-to-design-it-in-power-automate",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "articles/copilot-cloud-flows-tips.md",
+      "redirect_url": "/power-platform/important-changes-coming#retirement-of-copilot-in-the-designer-for-cloud-flows-and-agent-flows",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "articles/faq-copilot-cloud-flows.yml",
+      "redirect_url": "/power-platform/important-changes-coming#retirement-of-copilot-in-the-designer-for-cloud-flows-and-agent-flows",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "articles/faqs-copilot.md",
+      "redirect_url": "/power-platform/important-changes-coming#retirement-of-copilot-in-the-designer-for-cloud-flows-and-agent-flows",
+      "redirect_document_id": false
+    },
+    {
       "source_path": "articles/mobile/overview-mobile.md",
       "redirect_url": "/power-platform/important-changes-coming#deprecation-of-the-power-automate-mobile-app",
       "redirect_document_id": false
@@ -942,7 +972,7 @@
     },
     {
       "source_path": "articles/get-started-with-copilot.md",
-      "redirect_url": "../power-automate/create-cloud-flow-using-copilot",
+      "redirect_url": "/power-platform/important-changes-coming#retirement-of-copilot-in-the-designer-for-cloud-flows-and-agent-flows",
       "redirect_document_id": false
     },
     {
