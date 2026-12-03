@@ -5,7 +5,7 @@ author: kenseongtan
 ms.service: power-automate
 ms.subservice: desktop-flow
 ms.topic: article
-ms.date: 01/06/2026
+ms.date: 12/03/2026
 ms.author: kenseongtan
 ms.reviewer: ellenwehrle
 contributors:
@@ -42,9 +42,11 @@ This section presents all the prerequisites to create and use hosted machine gro
 ### Get access to the default VM image
 
 > [!NOTE]
+>
 > - The default VM image provided by Power Automate with Microsoft Edge preinstalled is based on the [Windows 365 Cloud PC image template: Windows 11 Enterprise Cloud PC 24H2](https://azuremarketplace.microsoft.com/marketplace/apps/microsoftwindowsdesktop.windows-ent-cpc). If you have specific software, configuration, or security constraints, use the [custom VM image](#use-custom-vm-images-for-your-hosted-machine-groups) capability.
 
 The default VM image is available to all users in the environment. If you can't see the default VM image, your admin disabled sharing of default VM images to users. In this case:
+
 - Users need either the **System Administrator** or **Desktop Flows Machine Configuration Admin** role to see and manage the default image.
 - For other users, the **System Administrator** or **Desktop Flows Machine Configuration Admin** has to share the default image with them before they can use it.
 
@@ -143,11 +145,11 @@ When you use custom VM images, the latest version of Power Automate for desktop 
 
 To use a specific version of Power Automate for desktop, follow these steps:
 
-1. Install the version of Power Automate for desktop you want and include it in your custom VM image. 
+1. Install the version of Power Automate for desktop you want and include it in your custom VM image.
 1. Add the following registry key to the image:
 
     | Hive | Key | Name | Type | Value |
-    |---|---|---|---|---|
+    | --- | --- | --- | --- | --- |
     | HKEY_LOCAL_MACHINE | SOFTWARE\WOW6432Node\Microsoft\Power Automate Desktop\Global | UseInstalledPADForHosted | String | True |
 
     > [!CAUTION]
@@ -189,15 +191,16 @@ To use the image in Power Automate, you need to share the image with Power Autom
 
 1. In the [Azure portal](https://portal.azure.com/), go to your Azure Compute Gallery.
 
-2. Go to the **Access Control (IAM)** settings.
+1. Go to the **Access Control (IAM)** settings.
 
-3. Select **Add** > **Add role assignment**.
+1. Select **Add** > **Add role assignment**.
 
-4. Select the role **Reader** and search for the Hosted machine group application: **Power Automate Hosted Machine Groups**. This allows our service to access the image to create the Hosted machine group.
+1. Select the role **Reader** and search for the Hosted machine group application: **Power Automate Hosted Machine Groups**. This allows our service to access the image to create the Hosted machine group.
 
 > [!NOTE]
 > If you can't find the application above, verify that the application exists in your tenant and provision it if necessary.
 > To verify that the application exists, go to the [Azure portal](https://portal.azure.com/) > **Microsoft Entra** > **Enterprise applications** > **All applications**, and search for application id: **51699864-8078-4c9e-a688-09a1db1b2e09**. If you can't find the application, provision it using the following command:
+>
 > ```
 > az ad sp create --id 51699864-8078-4c9e-a688-09a1db1b2e09
 > ```
@@ -277,7 +280,7 @@ To use your own network and provision Microsoft Entra joined hosted machine grou
 - [Allow network connectivity](/power-automate/ip-address-configuration#desktop-flows-services-required-for-runtime) to required services.
 - The network **must** have [explicit connectivity to the public internet](/azure/load-balancer/load-balancer-outbound-connections#scenarios).
 
-The virtual network needs to be created in the same location as your hosted machine groups. Following are the currently supported Power Platfrom geographies and their region mapping:
+The virtual network needs to be created in the same location as your hosted machine groups. Following are the currently supported Power Platform geographies and their region mapping:
 
 - Asia: East Asia
 - Australia: Australia East
@@ -343,6 +346,7 @@ To use your virtual network for hosted machine groups, you need to share the vir
 > [!NOTE]
 > If you can't find the application above, verify that the application exists in your tenant and provision it if necessary.
 > To verify that the application exists, go to [Azure portal](https://portal.azure.com/) > **Microsoft Entra** > **Enterprise applications** > **All applications**, and search for application id: **51699864-8078-4c9e-a688-09a1db1b2e09**. If you can't find the application, provision it using the following command:
+>
 > ```
 > az ad sp create --id 51699864-8078-4c9e-a688-09a1db1b2e09
 > ```
@@ -375,6 +379,11 @@ The last step before being able to reference your virtual network from Power Aut
 
 1. Once you selected all the members to add, review the permissions and users, and assign them.
 
+> [!NOTE]
+> The Azure **Reader** role allows makers to discover and select the virtual network in the portal. It doesn't govern authorization to use the network in Power Automate.
+>
+> Authorization to create a network connection is controlled by the **Create** privilege on the Dataverse **Flow Machine Network (`flowmachinenetwork`)** table. Administrators should manage this privilege through Dataverse security roles to restrict who can create network connections. Removing a maker's Azure **Reader** role alone doesn't prevent them from creating a network connection.
+
 ### Add a new network connection
 
 1. Sign in to [Power Automate](https://make.powerautomate.com).
@@ -396,9 +405,10 @@ The last step before being able to reference your virtual network from Power Aut
 1. Select the **Domain join type** for the machine.
 
 1. If you select **'Microsoft Entra hybrid join (preview)'**, provide the following information:
+
    - **DNS domain name** : The DNS name of the Active Directory domain used for connecting and provisioning hosted machines. For example, corp.contoso.com.
    - **Organizational unit (optional)** : An organizational unit (OU) is a container within an Active Directory domain that can hold users, groups, and computers. Ensure this OU syncs with Microsoft Entra Connect. Provisioning fails if this OU isn't syncing.
-   - **Network credential** : Stored as an [Azure Key Vault credential](create-azurekeyvault-credential.md). The user principal name (UPN) and its password connect the hosted machine groups to your Active Directory domain. For example, svcDomainJoin@corp.contoso.com. This service account must have permission to join computers to the domain and, if set, the target OU.
+   - **Network credential** : Stored as an [Azure Key Vault credential](create-azurekeyvault-credential.md). The user principal name (UPN) and its password connect the hosted machine groups to your Active Directory domain. For example, `svcDomainJoin@corp.contoso.com`. This service account must have permission to join computers to the domain and, if set, the target OU.
 
     > [!NOTE]
     > Provisioning a new network connection with Microsoft Entra hybrid join domain join type takes 10-15 minutes.
@@ -548,8 +558,8 @@ To update the scaling configuration of your hosted machine group:
 
 In this example, the customer has 10 Hosted Process capacity assigned to the environment and has configured three hosted machine groups with the following configuration.
 
-| Hosted machine group name | Max bots | Committed bots | 
-| ----------| -------| -------|
+| Hosted machine group name | Max bots | Committed bots |
+| --- | --- | --- |
 | Invoice Processing | 10 | 4 |
 | New Sales Processing | 10 | 4 |
 | Refund Request Processing | 10 | 2 |
@@ -557,9 +567,9 @@ In this example, the customer has 10 Hosted Process capacity assigned to the env
 :::image type="content" source="media/hosted-machine-groups/hosted-machine-group-example.png" alt-text="Hosted machine group scaling example.":::
 
 | Time | Event |
-| ----------| ---------------------|
-| 9AM - 11:59 AM | The Invoice Processing group has a high volume of desktop flow jobs and autoscales to 10 hosted bots (Max bots configuration) as no other groups have desktop flow jobs. |
-| 12PM - 4:59 PM | In addition to the high volume of desktop flow jobs for the Invoice Processing group, the New Sales Processing group now also has a high volume of desktop flow jobs queued, and therefore consumes the committed capacity of four hosted bots.|
+| --- | --- |
+| 9AM - 11:59 AM | The Invoice Processing group has a high volume of desktop flow jobs and automatically scales to 10 hosted bots (Max bots configuration) as no other groups have desktop flow jobs. |
+| 12PM - 4:59 PM | In addition to the high volume of desktop flow jobs for the Invoice Processing group, the New Sales Processing group now also has a high volume of desktop flow jobs queued, and therefore consumes the committed capacity of four hosted bots. |
 | 5PM - 6:59 PM | In addition to the high volume of desktop flow jobs for the Invoice Processing and New Sales Processing groups, the Refund Request Processing group now also has a high volume of desktop flow jobs queued, and therefore consumes the committed capacity of two hosted bots. |
 
 ## Update VM Image used by the hosted machine group
@@ -668,7 +678,8 @@ This section presents all the limitation of hosted machine groups.
 > [!IMPORTANT]
 >
 > Starting May 2nd, 2024, we will be updating the region mapping for environments in the United States and United Kingdom to ensure our services are deployed in regions with Azure Availability Zones support. This change will enhance the resiliency and availability of our services. The updated region mapping is as follows:
-> - United States: West US -> East US 
+>
+> - United States: West US -> East US
 > - United Kingdom: UK West -> UK South
 >
 > After the transition date, all new hosted machine groups will be provisioned in the updated region. If you have an existing hosted machine group that was provisioned before the transition, you will have the option to reprovision your hosted machine group via the Power Automate portal. If you’re using a custom VM image, please ensure that the VM image version has been replicated to the updated region before you reprovision your hosted machine group. Please ensure there are no desktop flow runs queued on the hosted machine group before you run the reprovision process.
@@ -713,13 +724,13 @@ Windows versions are supported for a limited time to provide the latest security
 Image scheduled for deprecation:
 
 | Name | Description | Reference | Deprecation date (0:00 UTC) | End of support date (0:00 UTC) |
-|------|-------------|-----------|-----------------------------|--------------------------------|
+| --- | --- | --- | --- | --- |
 | Default Windows 11 Enterprise 22H2 Image | Default Windows Desktop Image for use in Microsoft Desktop Flows. Windows 11 Enterprise 22H2 with Microsoft Edge. | `MicrosoftWindowsDesktop:windows-ent-cpc:win11-22h2-ent-cpc-os` | February 28, 2025 | May 31, 2025 |
 
 Recommended alternative image:
 
 | Name | Description | Reference |
-|------|-------------|-----------|
+| --- | --- | --- |
 | Default VM image – Windows 11 Enterprise 24H2 | Default Windows Desktop Image for use in Microsoft Desktop Flows. Windows 11 Enterprise 24H2 with Microsoft Edge. | `MicrosoftWindowsDesktop:windows-ent-cpc:win11-24h2-ent-cpc` |
 
 Impact:
@@ -737,8 +748,8 @@ Action:
 
 The following features aren't supported in sovereign clouds:
 
-| Feature not supported | Sovereign clouds|
-| ----------| --------------|
+| Feature not supported | Sovereign clouds |
+| --- | --- |
 | Work or school account | GCC, GCC High, DoD |
 | Custom VM images | GCC, DoD |
 
