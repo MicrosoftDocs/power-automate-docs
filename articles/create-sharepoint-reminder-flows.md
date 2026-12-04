@@ -6,9 +6,13 @@ author: HeatherOrt
 ms.service: power-automate
 ms.subservice: cloud-flow
 ms.topic: how-to
-ms.date: 11/25/2024
+ms.date: 11/25/2026
 ms.author: heortaol
 ms.reviewer: cyanderson
+ms.custom:
+  - ai-gen-docs-bap
+  - ai-seo-date: 11/25/2026
+ai-usage: ai-assisted
 ---
 
 # SharePoint remind me
@@ -18,7 +22,7 @@ Lists created with Microsoft Lists and SharePoint libraries allow you to define 
 ## Prerequisites
 
 - Access to Microsoft SharePoint Online.
-- A list, or library with a DateTime column.
+- A list or library with a Date and Time column visible in the current view.
 - Access to Power Automate.
 
 > [!NOTE]
@@ -29,14 +33,19 @@ Lists created with Microsoft Lists and SharePoint libraries allow you to define 
 ## Create a reminder flow
 
  1. [Create a list in Microsoft Lists](https://support.office.com/article/Create-a-list-in-SharePoint-0D397414-D95F-41EB-ADDD-5E6EFF41B083) with at least one DateTime column in the current view.
- 1. Select **Automate** > **Set a reminder** > **Date deactivated** (this is the column with the DateTime for the reminder).
+ 1. Select **Automate** > **Set a reminder**, and then select the date column you want to use.
+
+    **Date deactivated** is the example column in the following screenshot. Select your own column name rather than looking for a column with that exact name.
+
+    > [!NOTE]
+    > **Set a reminder** appears when a Date and Time column is shown in the current view. If the command is missing, check the column's type and add it to the view.
 
     > [!div class="mx-imgBorder"]
     > ![Screenshot of how to select a reminder flow.](media/create-sharepoint-reminder-flows/select-reminder-flow.png "Select a reminder flow")
 
 1. Optionally, you might need to sign into the services that this Power Automate template uses.
      
-1. Select **Continue**.
+1. When the required connections show green check marks, select **Continue**.
 
 1. Provide a **Flow name** and the number of days prior to the DateTime column entry when you want to receive the reminder alert on the **Set a reminder** card.
 

@@ -1,6 +1,6 @@
 ---
 title: Trigger a cloud flow from any message in Microsoft Teams
-description: Learn how to create a create and trigger an instant flow from any message in Microsoft Teams
+description: Create an instant flow from a Microsoft Teams message with the For a selected message trigger. Review the environment and sharing requirements.
 services: ''
 suite: flow
 documentationcenter: na
@@ -18,7 +18,11 @@ ms.subservice: cloud-flow
 ms.topic: how-to
 ms.tgt_pltfrm: na
 ms.workload: na
-ms.date: 01/12/2023
+ms.date: 11/25/2026
+ms.custom:
+  - ai-gen-docs-bap
+  - ai-seo-date: 11/25/2026
+ai-usage: ai-assisted
 ---
 
 # Trigger a cloud flow from any message in Microsoft Teams
@@ -29,13 +33,21 @@ Use the **For a selected message** trigger in the Teams connector to trigger a c
 
 ## Create the flow
 
-1. Sign in to [Power Automate](https://flow.microsoft.com).
+You can start with a template from a Teams message. This route opens templates that use the **For a selected message** trigger.
 
-1. Enter a name for your flow.
+Flows created through the Workflows app are in your organization's default environment. Check the app requirements for each task:
 
-1. Select the **For a selected message** trigger.
+- **Create or manage flows in the Workflows app**: Your Teams administrator must enable **Workflows**. For creation options, see [Create flows in Microsoft Teams](teams/teams-app-create.md).
+- **Run a flow from a message**: The **For a selected message** trigger requires the **Power Automate Actions** app to be unblocked in the Teams admin center. See the [Microsoft Teams connector requirements](/connectors/teams/#known-issues-and-limitations-with-triggers).
 
-1. Select **Create**. You must sign in to Teams if you aren't already signed in.
+1. Sign in to [Microsoft Teams](https://teams.microsoft.com).
+1. On a message, select **More options** (**...**).
+1. Select **More actions** > **Create new action**.
+1. Select a template and set up its required connections.
+1. Select **Next** and provide the parameters the template requires.
+1. Complete setup and check for the confirmation that the flow was created.
+
+Before distributing a message-triggered flow, review the default-environment and sharing requirements in [Known issues and limitations](#known-issues-and-limitations). Creating the flow doesn't automatically share it with everyone in the conversation.
 
 The **For a selected message** trigger has an optional input in the form of an adaptive card. Use an adaptive card to construct a form to collect information from the user who triggers the flow. For instance, if the flow creates a task, you can use an adaptive card to collect information like the title of the task and the description.
 

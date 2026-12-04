@@ -1,6 +1,10 @@
 ---
-title: Use the admin center to manage environments and data policies | Microsoft Docs
-description: The Power Automate admin center is retired and Power Automate admins must use the Power Platform admin center to manage data policies and environments for Power Automate deployments.
+title: Manage Power Automate in the Power Platform Admin Center
+description: Manage Power Automate environments, data policies, and activity logging in the Power Platform admin center with the appropriate administrative roles.
+ms.custom:
+  - ai-gen-docs-bap
+  - ai-seo-date: 11/25/2026
+ai-usage: ai-assisted
 services: ''
 suite: flow
 documentationcenter: na
@@ -13,26 +17,34 @@ ms.subservice: cloud-flow
 ms.topic: article
 ms.tgt_pltfrm: na
 ms.workload: na
-ms.date: 10/09/2021
+ms.date: 11/25/2026
 ms.author: angieandrews
 ms.reviewer: cyanderson
 search.audienceType: 
   - admin
 ---
-# The admin center
+# Manage Power Automate in the Power Platform admin center
 
-The admin center is the central location where tenant admins and environment admins manage an organization’s data policies and environments. Any changes you make in the admin center are immediately available to users within the organization.
+Use the [Power Platform admin center](https://admin.powerplatform.microsoft.com/) to manage Power Automate environments, data policies, and administrative monitoring. The tasks and resources you can manage depend on your administrative role and permissions in each environment.
 
 Here's a quick video about the admin center.
 
 >[!VIDEO https://learn-video.azurefd.net/vod/player?id=45db614b-f157-4a1d-8c57-c88a41ad7fda]
 
 > [!NOTE]
-> The Power Automate admin center is retired and Power Automate admins will be automaticaly redirected to the Microsoft [Power Platform admin center](https://aka.ms/ppac) to manage data policies and environments for Power Automate deployments.
+> The Power Automate admin center is retired. Use the [Power Platform admin center](https://aka.ms/ppac) to manage Power Automate deployments.
 
 ## Access the admin center
 
-Browse to <https://admin.powerplatform.microsoft.com/>.
+Sign in to the [Power Platform admin center](https://admin.powerplatform.microsoft.com/) with your work or school account.
+
+- Use **Manage** for environments and tenant settings.
+- Use **Security** for security and governance tasks.
+- Use **Monitor** for operational monitoring.
+
+For the current navigation and task areas, see [Overview of the Power Platform admin center](/power-platform/admin/new-admin-center).
+
+Administrative access and Dataverse data access are separate. The Environment Admin role applies to environments without a Dataverse database. In environments with Dataverse, security roles control data access; use the appropriate role for the task rather than assuming an admin title grants access to all data. Learn more in [Role-based security roles for Dataverse](/power-platform/admin/database-security).
 
 ## Environments
 
