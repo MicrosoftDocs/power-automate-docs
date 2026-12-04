@@ -59,6 +59,8 @@ The distribution list admin must first give you [permissions](/microsoft-365/adm
 
 You can use Power Automate to [build an approval process that notifies users via email](https://o365hq.com/blog/build-an-approval-process-with-power-automate).
 
+For an example that acts on the approval — assigning a Microsoft 365 license through group membership once the requester's manager approves, then emailing the result — see [approve and assign a Microsoft 365 license with Power Automate](https://itpartnerhq.com/blog/approve-and-assign-microsoft-365-licence-power-automate).
+
 ## Send reminder email to approvers
 
 You can also send [reminder emails for approval requests](https://make.powerautomate.com/blog/approval-reminders-using-parallel-branches).
