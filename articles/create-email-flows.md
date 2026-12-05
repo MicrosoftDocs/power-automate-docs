@@ -6,9 +6,13 @@ author: v-aangie
 ms.service: power-automate
 ms.subservice: cloud-flow
 ms.topic: how-to
-ms.date: 10/09/2024
+ms.date: 11/25/2026
 ms.author: angieandrews
 ms.reviewer: cyanderson
+ms.custom:
+  - ai-gen-docs-bap
+  - ai-seo-date: 11/25/2026
+ai-usage: ai-assisted
 search.audienceType: 
   - flowmaker
   - enduser
@@ -31,11 +35,20 @@ Here are some of the most frequently used ways to create flows to manage your em
 
 1. **Create a cloud flow from a connector**: In Power Automate, select **Connectors** from the left side of the screen, search for the connector you want, and then select it to create your flow. For example, search for **outlook** to find connectors for Outlook for Microsoft 365.
 
+## Choose the Outlook connector for your account
+
+Before creating an email flow or configuring a template, choose the connector that matches the email account you want to use:
+
+- For a work or school account, use **Office 365 Outlook**.
+- For a personal Microsoft account, use **Outlook.com**.
+
+The connectors have similar operations, but they connect to different account types. Select the trigger or action from the appropriate connector and sign in with that account. For examples and links to the available operations, see [Overview of using Outlook and Power Automate](email-overview.md).
+
 ## Related information
 
 - [Overview of using Outlook and Power Automate](email-overview.md)
 - [Customize email in flows](email-customization.md)
 - [Create flows for popular email scenarios](email-top-scenarios.md)
-- [Training: Create flows to manage email (module)](create-email-flows.md)
+- [Training: Enhance productivity with Power Automate and the Office 365 Outlook Connector (module)](/training/modules/enhance-productivity/)
 
 [!INCLUDE[footer-include](includes/footer-banner.md)]

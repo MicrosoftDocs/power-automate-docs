@@ -5,8 +5,12 @@ author: DBEKI
 ms.contributors:
   - tatianas
   - evsung
-ms.date: 06/10/2025
-ms.custom: 
+ms.date: 11/25/2026
+ms.custom:
+  - ai-gen-docs-bap
+  - ai-seo-date: 11/25/2026
+ai-usage: ai-assisted
+ms.subservice: cloud-flow
 ms.topic: concept-article
 ms.author: tatianas
 ms.reviewer: cyanderson
@@ -41,6 +45,8 @@ At the individual flow level, owners can share a cloud flow in two main ways: [a
 - **Owner/co-owner**: A co-owner has essentially the same privileges as the original creator of the flow. Co-owners can view the run history, edit the flow's design, change its settings, start and stop the flow, manage connections, and add or remove other owners. In other words, full control is given to any co-owner, except they can't remove the original creator. Co-owners also display the flow on their **Team flows** list and can manage it like any flow they made themselves. Because of the breadth of these permissions, only trusted individuals or groups should be added as co-owners. 
 
     Example: If Alice is a co-owner of Bob's flow, Alice can modify that flow or delete it, so Bob's team should only add Alice if such access is intended.
+
+    Co-ownership doesn't let Alice modify the credentials of a connection Bob created. Review the flow's connections separately from its owners. Learn more in [Share a cloud flow](create-team-flows.md#add-an-owner-to-a-cloud-flow).
   
 * **Run-only user**: A run-only user is restricted to executing the flow, typically through a manual trigger like a button or SharePoint item trigger. They can't open the flow in edit mode, see its internal logic, or view past run history. This is ideal for scenarios where one wants colleagues to benefit from the automation. For example, run a button flow or an instant data processing task without giving them design privileges. Run-only users display the flow's name and can run it, but if they try to inspect details, they have limited visibility. They also can't add others or alter the flow in any way.
 
@@ -87,7 +93,9 @@ To mitigate these risks, organizations should adopt a combination of policy, tec
 
 - **Review and limit co-ownership:** Sharing flows with co-owners should be done sparingly. Each co-owner effectively becomes a full owner of the flow, so limit the number of co-owners to only those necessary. If a flow was shared with an external person, for example, a developer or consultant from another team for troubleshooting, ensure that you remove their co-ownership after the issue is resolved. Do this unless there's an ongoing need. Organizations might implement governance processes where the addition of a co-owner outside the environment triggers an alert or requires approval. This can be achieved by using Power Automate governance tooling (for example, an admin flow using the Power Platform administration connectors to detect when a new owner is added to a flow). Then, they notify IT or a Power Platform Center of Excellence team.
 
-- **Prefer run-only sharing for external users**: If sharing with users who aren't environment members is unavoidable or justified, use run-only permissions wherever possible instead of full edit rights. Run-only access significantly reduces risk: The user can't view flow logic or alter it, and they get past run data, which might contain sensitive payloads.
+- **Prefer run-only sharing for external users**: If sharing is appropriate for the users and environment, use run-only permissions for supported instant flows instead of granting edit rights. Run-only sharing doesn't grant access to edit the flow or view its past run history. It doesn't replace the environment-access requirements for the flow.
+
+    Review each connection when configuring run-only access. **Provided by run-only user** uses the invoking user's connection. An embedded connection uses the account associated with that connection, which might have access to data the invoking user can't access directly. Learn more in [Share a cloud flow with run-only permissions](create-team-flows.md#share-a-cloud-flow-with-run-only-permissions).
 
     For example, if a flow sends customer data through email, a run-only user can trigger that email send but can't open the flow to get the customer details that were processed yesterday. This principle aligns with least privilege&mdash;give the minimum access needed for the user's role. Run-only sharing can often achieve the business requirement of letting someone trigger or utilize a flow without handing over control.
 

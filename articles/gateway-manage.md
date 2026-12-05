@@ -13,9 +13,13 @@ ms.subservice: cloud-flow
 ms.topic: how-to
 ms.tgt_pltfrm: na
 ms.workload: na
-ms.date: 07/16/2024
+ms.date: 11/25/2026
 ms.author: angieandrews
 ms.reviewer: cyanderson
+ms.custom:
+  - ai-gen-docs-bap
+  - ai-seo-date: 11/25/2026
+ai-usage: ai-assisted
 search.audienceType: 
   - flowmaker
   - enduser
@@ -24,6 +28,8 @@ search.audienceType:
 # Manage an on-premises data gateway in Power Automate
 
 Install and manage an on-premises data gateway to securely integrate a variety of cloud-based apps with your on-premises data and apps through Power Automate.
+
+Data gateways connect cloud flows to on-premises data sources. They aren't the supported connectivity method for desktop flows. For desktop-flow machines, see [Switch from gateways to direct connectivity](desktop-flows/manage-machines.md#switch-from-gateways-to-direct-connectivity).
 
 With a gateway, you can connect to on-premises data over the following connections.
 
@@ -62,10 +68,14 @@ To install a gateway, follow the steps in [Install an on-premises data gateway](
 
 ## View your gateways
 
-Sign in to [Power Automate](https://make.powerautomate.com), and then select **Data** > **Gateways** in the navigation pane on the left side.
+Use the Power Platform admin center to administer your gateways:
 
-> [!NOTE]
-> If you created or were given access to a gateway in Power Apps, that gateway appears in the **My gateways** list in Power Automate.
+1. Sign in to the [Power Platform admin center](https://admin.powerplatform.microsoft.com/).
+1. Select **Manage**.
+1. Under **Data**, select **Data (preview)**.
+1. Select the gateway cluster you want to manage.
+
+Gateway administrators can manage gateways for which they have administrative access. Microsoft Entra Global Administrators and Fabric Administrators can also use **Tenant administration** to switch to a tenant-wide view. You don't need to make every gateway user a tenant administrator. For available roles and operations, see [On-premises data gateway management](/power-platform/admin/onpremises-data-gateway-management).
 
 ## Cluster your gateways
 
@@ -77,11 +87,10 @@ Once you've set up a gateway cluster, you can allow traffic to be distributed ac
 
 Follow these steps to distribute your traffic across your gateways:
 
-1. Select **Data** on the navigation bar on the left side.
-1. Select **Gateways**.
-1. Select any of your gateways.
+1. Open **Manage** > **Data (preview)** in the Power Platform admin center.
+1. Select your gateway cluster, and then select **Settings**.
 1. Select **Distribute requests across all active gateways in this cluster**.
-1. Select **Apply** to save your changes.
+1. Save your changes.
 
 For more information, see [Understand gateways](gateway-reference.md).
 
