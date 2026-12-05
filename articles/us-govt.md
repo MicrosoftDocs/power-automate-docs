@@ -12,6 +12,10 @@ ms.author: kenseongtan
 ms.reviewer: cyanderson
 search.audienceType: 
   - admin
+ms.custom:
+  - ai-gen-docs-bap
+  - ai-seo-date: 11/25/2026
+ai-usage: ai-assisted
 ---
 
 # Power Automate US Government
@@ -225,7 +229,9 @@ focusing attention on AzureCloud.usgovtexas, and AzureCloud.usgovvirginia, and/o
 
 ## On-premises Data Gateway configuration
 
-Install an [on-premises data gateway](./gateway-manage.md) to transfer data quickly and securely between a canvas app that's built in Power Automate and a data source that isn't in the cloud. Examples include on-premises SQL Server databases or on-premises SharePoint sites.
+Install an [on-premises data gateway](./gateway-manage.md) to connect a Power Automate cloud flow to a data source that isn't in the cloud. Examples include on-premises SQL Server databases or on-premises SharePoint sites.
+
+This section covers gateways for cloud-flow data connections. Desktop flows use machine-management capabilities instead. For desktop-flow connectivity, see [Switch from gateways to direct connectivity](desktop-flows/manage-machines.md#switch-from-gateways-to-direct-connectivity).
 
 If your organization (tenant) has configured and successfully connected the on-premises data gateway for PowerBI US Government, then the process your organization followed to enable that also enables on-premises connectivity for Power Automate.
 

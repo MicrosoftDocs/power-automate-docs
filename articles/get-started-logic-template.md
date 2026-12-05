@@ -18,6 +18,10 @@ search.audienceType:
   - flowmaker
   - enduser
 ms.collection: get-started
+ms.custom:
+  - ai-gen-docs-bap
+  - ai-seo-date: 11/25/2026
+ai-usage: ai-assisted
 ---
 
 # Create a cloud flow from a template in Power Automate
@@ -57,13 +61,15 @@ To complete this example, you need accounts with access to the following:
 
 1. After you confirm your connections, select **Continue**.
 
-    Your flow appears, showing each action with an orange title bar.
+    Your flow opens in the cloud flows designer.
 
 ## Customize your flow
 
-1. Select the title bar for an event to expand it, and then customize it (for example, by specifying a filter on the email that interests you).
+1. Select the trigger or action you want to customize, such as the email trigger whose filter you want to change.
 
-1. Actions that require input from you are automatically be expanded.
+    In the new designer, selecting a card opens its configuration pane. Use the **Parameters** tab to enter the values for that step. In the classic designer, configure the fields in the expanded card. Learn more in [Explore the cloud flows designer](flows-designer.md).
+
+1. Review the actions for inputs that you need to supply.
   
     For example, the **Post message** action is expanded because you need to enter a channel, such as your *\@username*. You can also customize the message content. By default, the message contains just the subject, but you can include other information.
 
@@ -72,6 +78,17 @@ To complete this example, you need accounts with access to the following:
 1. If you're satisfied with your flow, select **Save**.
 
 Now, when your manager sends you an email, you receive a Slack message that contains the information that you specified.
+
+## Test the configured flow
+
+Saving a flow doesn't verify that its connections and configured actions work together.
+
+1. Select **Test** in the designer and follow the instructions for the trigger.
+1. Generate an event that matches the trigger conditions. For this example, the email must match the manager-email trigger configuration.
+1. Review the resulting run and inspect the trigger and action results.
+1. Confirm that the message reached the Slack destination you configured.
+
+If a step fails, review its run details and configuration before using the flow. For the designer's testing controls, see [Test a cloud flow](flows-designer.md#test-button).
 
 ## Related information
 

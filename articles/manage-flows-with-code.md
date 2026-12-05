@@ -1,25 +1,37 @@
 ---
 title: Work with cloud flows using code
-description: Learn how to work with cloud flows using code using the Dataverse SDK for .NET and Web API.
+description: Manage solution-aware cloud flows with the Dataverse SDK for .NET or Web API. Review Dataverse access requirements before working with flows.
 author: ChrisGarty
 contributors:
   - ChrisGarty
   - v-aangie
   - JimDaly
 ms.reviewer: cyanderson
-ms.date: 10/29/2024
+ms.date: 11/25/2026
 ms.service: power-automate
 ms.subservice: cloud-flow
 ms.topic: how-to
 ms.author: cgarty
 audience: Power user
+ms.custom:
+  - ai-gen-docs-bap
+  - ai-seo-date: 11/25/2026
+ai-usage: ai-assisted
 ---
 
 # Work with cloud flows using code
 
-All flows are stored in Dataverse and you can use either the Dataverse SDK for .NET or Web API to manage them.
+Use the Dataverse SDK for .NET or Web API to manage the solution-aware cloud flows described in this article. These APIs work with flow records in Dataverse.
 
-This article covers the management of flows included on the **Solutions** tab in Power Automate. Currently, managing flows under **My Flows** aren't supported with code.
+The operations and examples in this article cover flows included on the **Solutions** tab in Power Automate. Don't assume that they apply to every flow listed under **My flows**. To understand solution-aware flows, see [Overview of solution-aware flows](overview-solution-flows.md).
+
+## Prerequisites
+
+- An environment with a Dataverse database and the solution-aware cloud flow you want to manage.
+- An authenticated connection to that environment's Dataverse endpoint.
+- A security role with the privileges required for the flow records and operations you use.
+
+Environment management permissions don't automatically grant Dataverse data access. Check the [Dataverse security roles](/power-platform/admin/database-security) and the authentication guidance in [How to connect?](#how-to-connect) before running the examples.
 
 ## Interact with Dataverse APIs
 
