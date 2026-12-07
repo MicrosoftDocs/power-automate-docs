@@ -4,11 +4,12 @@ description: Learn how to store and read event log data directly from network is
 author: rosikm
 contributors:
   - rosikm
-  - v-aangie 
+  - v-aangie
+  - cyrilanderson
 ms.service: power-automate
 ms.subservice: process-advisor
 ms.topic: how-to
-ms.date: 04/22/2024
+ms.date: 12/07/2026
 ms.author: michalrosik
 ms.reviewer: cyanderson
 ms.custom:
@@ -27,58 +28,68 @@ Perform and verify your Azure Storage account is network isolated.
 In the [Azure portal](https://portal.azure.com), go to the **Networking** tab for the storage account and proceed to set the following values.
 
 These fields are expected to be permanently set:
+
 - **Enabled from selected virtual networks and IP addresses**
 - **Allow Azure services on the trusted services list to access this storage account** 
 
- This field can be temporarily set:
+This field can be temporarily set:
+
 - **Add your client IP address** 
 
 The following screenshot shows the permanent and temporary fields.
 
 :::image type="content" source="media/process-mining-byo-azure-data-lake-private/azure-portal-settings.png" alt-text="Screenshot of the storage account settings.":::
 
-## Create a managed identity
+## Before you start
 
 You need to run a PowerShell script to create a managed identity. This script needs to be run per environment.
 
 The minimum required role to complete all steps is **Azure Subscription Owner** for the subscription that contains the storage account. The user must be an administrator on the environment that the policy will be connected.
 
-The following steps are needed from a completely new state:
+- Install Azure CLI on your machine: https://aka.ms/InstallAzureCliWindows
+- You need the following PowerShell modules. If you don't have them, open PowerShell and run the commands to install:
+  - Azure Az PowerShell module: `Install-Module -Name Az`
+  - Azure Az.Resources PowerShell module: `Install-Module -Name Az.Resources`
+  - Power Platform admin PowerShell module: `Install-Module -Name Microsoft.PowerApps.Administration.PowerShell`
+- Install Power Platform Enterprise Policies module: `Install-Module -Name Microsoft.PowerPlatform.EnterprisePolicies`
+- Clone the [PowerPlatform-EnterprisePolicies repository on GitHub](https://github.com/microsoft/PowerPlatform-EnterprisePolicies) to a location where you can run PowerShell commands: `git clone https://github.com/microsoft/PowerPlatform-EnterprisePolicies.git`. Scripts are organized in subfolders under `Source`. Run scripts from its specific subfolder—for example, `Source\Microsoft.PowerPlatform.EnterprisePolicies\Public\Identity`.
 
-1. Install Azure CLI on your machine: https://aka.ms/InstallAzureCliWindows
-1. Get the compressed folder in https://github.com/microsoft/PowerApps-Samples/blob/master/powershell/managed-identities/Common.zip and download.
-1. Extract the compressed folder and make sure you can run PowerShell scripts from that location.
-1. From the root of the folder, go through the ollowing set of steps. Some modification is necessary to the scripts.
-1. Take the following PowerShell script and use it to create a new `.ps1` file in the root of the `Common` directory. Choose any name for it.
+## Create and enable a managed identity
 
-```powershell
-# PowerShell script
-# To have ready beforehand $subscriptionId, $resourceGroupName, $enterprisePolicyLocation, $environmentId
-# Note: The $enterprisePolicyLocation must be set to the same location as the environment. And the environments with spaces should have the spaces removed i.e. “South Africa” -> “southafrica”
-# Note: You can choose the value for $NewEnterprisePolicyName i.e. CreateMSITokenForExternalLake  
-Install-Module -Name Microsoft.PowerApps.Administration.PowerShell
-Install-Module -Name Microsoft.PowerApps.PowerShell -AllowClobber
-Az login
-Update-AzConfig -DefaultSubscriptionForLogin $subscriptionId
-./SetupSubscriptionForPowerPlatform.ps1
-$subscriptionId
-cd Identity
-./CreateIdentityEnterprisePolicy.ps1
-$subscriptionId
-$resourceGroupName
-$NewEnterprisePolicyName
-$enterprisePolicyLocation
-./NewIdentity.ps1 -environmentId $environmentId -policyArmId /subscriptions/$subscriptionId/resourceGroups/$resourceGroupName/providers/Microsoft.PowerPlatform/enterprisePolicies/$NewEnterprisePolicyName -endpoint prod
-```
+1. Open Azure CLI with run as administrator and sign into your Azure subscription using the command: `az login`  Learn more in: [Sign in with Azure CLI](/cli/azure/authenticate-azure-cli)
+1. (Optional) if you have multiple Azure subscriptions, make sure to run `Update-AzConfig -DefaultSubscriptionForLogin { Azure subscription id }` to update your default subscription.
+1. From the `Source` folder run the following script, using your Azure subscription ID:
 
-6. To find the respective $enterprisePolicyLocation for the previous script, go to:
-    1. The $enterprisePolicyLocation must be set to the same location as the environment. And the environments with spaces should have the spaces removed.
-    1. For example, set  *South Africa* as *southafrica*.
-1. Run the newly created `.ps1` file using Windows PowerShell.
+   ```powershell
+   ./SetupSubscriptionForPowerPlatform.ps1 <subscription-id>
+   ```
 
-    :::image type="content" source="media/process-mining-byo-azure-data-lake-private/prompt-ps.svg" alt-text="Screenshot of PowerShell prompt with run ps1 script command.":::
+1. To create an enterprise policy, in PowerShell, import the Power Platform Enterprise Policies module and create the enterprise policy. The cmdlet registers the required resource providers for the subscription:
 
-1. Walk through the series of steps until the script outputs a successful **202** response.
+   ```powershell
+   Import-Module Microsoft.PowerPlatform.EnterprisePolicies
+   New-IdentityEnterprisePolicy -SubscriptionId <subscription-id> -ResourceGroupName <resource-group-name> -PolicyName <enterprise-policy-name> -PolicyLocation <location>
+   ```
+  
+   Fill in your specific values for:
+   
+   - Azure subscription ID
+   - Azure resource group name
+   - Preferred enterprise policy name
+   - Azure resource group location
+
+1. To enable an enterprise policy, in PowerShell, import the Power Platform Enterprise Policies module and enable the enterprise policy. The cmdlet registers the required resource providers for the subscription:
+
+   ```powershell
+   Import-Module Microsoft.PowerPlatform.EnterprisePolicies
+   Enable-Identity -EnvironmentId <environment-id> -PolicyArmId "/subscriptions/<subscription-id>/resourceGroups/<resource-group-name>/providers/Microsoft.PowerPlatform/enterprisePolicies/<enterprise-policy-name>"
+   ```
+
+   Fill in the specific values for:
+   
+   - Environment ID
+   - Azure resource group name
+   - Preferred enterprise policy name
 
 > [!NOTE]
 > Only one managed identity can be associated to a Dataverse environment at a time. If another is connected to the same environment, then the previous association is lost.
@@ -103,19 +114,20 @@ If you get the error message, **Couldn't connect to container** in the [Connecti
 
 :::image type="content" source="media/process-mining-byo-azure-data-lake-private/error.png" alt-text="Screenshot of the error message when connecting to the container.":::
 
-To fix this error, go to ***[your_org_url]*****/main.aspx?app=d365default&forceUCI=1&pagetype=entitylist&etn=datalakefolder** and replace ***[your_org_url]*** with the real value.
+To fix this error, go to **[your_org_url]/main.aspx?app=d365default&forceUCI=1&pagetype=entitylist&etn=datalakefolder**, replacing **[your_org_url]** with the real value.
 
-1. Find ***[your_org_url]*** by doing the following steps:
-    1. In the Power Automate environments, go to the Process Mining homepage.
-    1. Select **Ctrl** + **Alt** + **A**.
-    1. In **Instance url**, find ***[your_org_url]***.
-    1. Go to ***[your_org_url]*****/main.aspx?app=d365default&forceUCI=1&pagetype=entitylist&etn=datalakefolder** and replace ***[your_org_url]*** with the real value.
+To find **[your_org_url]**:
 
-        Example:<br/>
-        `https://org0a00aab.crm10.dynamics.com/main.aspx?app=d365default&forceUCI=1&pagetype=entitylist&etn=datalakefolder`
+1. In the Power Automate environments, go to the Process Mining homepage.
+1. Select **Ctrl** + **Alt** + **A**.
+1. In **Instance url**, find **[your_org_url]**.
+1. Go to **[your_org_url]/main.aspx?app=d365default&forceUCI=1&pagetype=entitylist&etn=datalakefolder** and replace ***[your_org_url]*** with the real value.
 
-1. On the loaded page, do the following steps:
-    1. From the table, select the appropriate **data lake folder** record.
-    1. At the top of the screen, select **Share**.
-    1. To search for the user to add, select **Add User/Team**.
-    1. Select **Share**.
+For example: `https://org0a00aab.crm10.dynamics.com/main.aspx?app=d365default&forceUCI=1&pagetype=entitylist&etn=datalakefolder`
+
+Once the right page is loaded, do the following steps:
+
+1. From the table, select the appropriate **data lake folder** record.
+1. At the top of the screen, select **Share**.
+1. To search for the user to add, select **Add User/Team**.
+1. Select **Share**.
