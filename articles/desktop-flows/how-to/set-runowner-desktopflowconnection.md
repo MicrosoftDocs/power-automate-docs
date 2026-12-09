@@ -3,9 +3,9 @@ title: Set a run owner on a desktop flow connection
 description: Learn how to set a run owner on a desktop flow connection using a service principal identity in Power Automate.
 author: quseleba
 ms.topic: how-to
-ms.date: 10/07/2025
+ms.date: 12/09/2026
 ms.author: iriverain
-ms.reviewer: iriverain
+ms.reviewer: smurkute
 ms.service: power-automate
 ms.subservice: desktop-flow
 search.audienceType:
@@ -20,40 +20,40 @@ ms.custom:
 # Set a run owner on a desktop flow connection 
 
 
-When a connection is shared, the recipient can execute scripts, retrieve script IDs, and CloudConnector IDs, potentially performing unauthorized actions on behalf of the connection owner. This reason is why desktop flow connection sharing wasn't available.
+When you share a connection, the recipient can run scripts, get script IDs, and get CloudConnector IDs. They might take actions that you didn't authorize on behalf of the connection owner. For this reason, desktop flow connection sharing wasn't available.
 
-To enable Application Lifecycle Management (ALM) with a pipeline owned by a service principal, a new "run owner" role is included in the desktop flow connection. This new role separates the connection owner from the run owner. Sharing a desktop flow connection with a service principal (also known as pipeline SPN) is only possible if the run owner is another service principal (also known as run owner SPN).
+To enable Application Lifecycle Management (ALM) with a pipeline owned by a service principal, add a new **run owner** role to the desktop flow connection. This new role separates the connection owner from the run owner. You can share a desktop flow connection with a service principal (also known as pipeline SPN) only if the run owner is another service principal (also known as run owner SPN).
 
 > [!IMPORTANT]
 >
 > - A run owner of a desktop flow is the user whose permissions are checked during the flow execution.
-> - Connections created using the Power Automate portal use the connection's creator (the user who creates the connection) as the run owner.
+> - Connections you create by using the Power Automate portal use the connection's creator (the user who creates the connection) as the run owner.
 
 To run a flow, a user needs:
 
-- To have the "Environment Maker" role at minimum (defined in the Power Automate admin center).
-- To have access to Dataverse tables used by the flow, including:
+- At least the **Environment Maker** role (defined in the Power Automate admin center).
+- Access to Dataverse tables that the flow uses, including:
   - The machine or machine group (or hosted machine group, if applicable)
   - The Desktop Flow script
   - Credentials (if any on the connection)
-  - Any dependency inside the desktop flow script (such as cloud connector, credential, etc.)
-  - Work queues (if used by the flow)
+  - Any dependency inside the desktop flow script (such as cloud connector, credential, and so on)
+  - Work queues (if the flow uses them)
+- Access to any non-embedded connections that connector actions in the desktop flow use. The run owner must have these connections shared with them.
 
 Users can now explicitly select a Microsoft Entra Identity as the run owner.
 
-Only connections with an explicitly selected run owner can be shared with other users. In this case, recipients of desktop flow connection sharing are limited to service principal users.
+You can share only connections with an explicitly selected run owner. In this case, you can share desktop flow connection sharing only with service principal users.
 
 ## Restrictions
 
 ### Run owner identity restrictions
 
-- The explicit run owner needs to be of type Service Principal.
+- The explicit run owner needs to be a service principal.
 - The service principal needs to be registered in the same tenant as the connection creator.
 - Connections with an explicit run owner only support certificate-based authentication.
 
 ### Product restrictions
 
-- Connections with an explicit run owner can't be used to run a desktop flow with non-embedded cloud flows.
 - "Connect with sign-in for attended runs" connections aren't supported.
 
 > [!NOTE]
@@ -67,22 +67,22 @@ Only connections with an explicitly selected run owner can be shared with other 
 
 ## Prerequisite
 
-Have a service principal user already set up in Microsoft Entra with certificate-based authentication.
+Set up a service principal user in Microsoft Entra with certificate-based authentication.
 
 ## How to set up the service principal identity used as run owner
 
 > [!IMPORTANT]
-> In this article, replace all squared brackets `[...]` in URLs and input/output data with values specific to your scenario.
+> In this article, replace all square brackets `[...]` in URLs and input/output data with values specific to your scenario.
 
 ### Register the service principal identity as an environment application user
 
 1. Add the service principal user as an application user on your environment. Learn more in [Manage Application User](/power-platform/admin/manage-application-users).
 
-1. Add the "Environment Maker" role to the application user. Learn more in [Manage Roles for an Application User](/power-platform/admin/manage-application-users#manage-roles-for-an-application-user)
+1. Add the "Environment Maker" role to the application user. Learn more in [Manage Roles for an Application User](/power-platform/admin/manage-application-users#manage-roles-for-an-application-user).
 
 ### Share Dataverse tables
 
-The run owner needs to have access to all the Dataverse tables used by the flow during execution.
+The run owner needs access to all the Dataverse tables that the flow uses during execution.
 
 | Table  |  Link  |
 |-------|---------------|
@@ -92,6 +92,9 @@ The run owner needs to have access to all the Dataverse tables used by the flow 
 | Desktop Flow script | [Share a desktop flow](/power-automate/desktop-flows/how-to/share-export-desktop-flows)|
 | Credential | [Share a credential](/power-automate/desktop-flows/create-azurekeyvault-credential#share-a-credential) |
 | Work Queue | [Share a work queue](/power-automate/desktop-flows/work-queues-manage#share-a-work-queue)|
+
+> [!NOTE]
+> If the desktop flow uses connector actions with non-embedded connections, share those connections with the run owner service principal. Learn more in [Share desktop flows that contain connector actions](share-desktop-flows-that-contain-connector-actions.md).
 
 ## Create a connection with a run owner
 
@@ -118,7 +121,7 @@ Authorization: Bearer eyJ0eXAiOiJKV1QiLCJu...
 
 The body content changes according to the type of machine credentials used.
 
-If you use a credential, it needs to be shared with the service principal identity before creating the connection. Learn more in [Share a credential](/power-automate/desktop-flows/create-azurekeyvault-credential#share-a-credential)
+If you use a credential, you need to share it with the service principal identity before creating the connection. Learn more in [Share a credential](/power-automate/desktop-flows/create-azurekeyvault-credential#share-a-credential).
 
 Placeholders defined for the request body:
 
@@ -306,7 +309,7 @@ The response contains:
 - `CONNECTION_STATUS`: the creation status
 
 > [!IMPORTANT]
-> Check that the connection status received is `Connected`. You can receive a valid response (201 Created) with an invalid connection status.
+> Check that the connection status you receive is `Connected`. You can receive a valid response (201 Created) with an invalid connection status.
 If there's an error creating the connection, the response shows the error details.
 
 Error response:
@@ -334,27 +337,27 @@ Error response:
 
 ## Update a connection with a run owner
 
-You can update an existing connection with new parameters (display name, credentials, run owner identity) using the same PUT request as for the [Create Connection request](#create-a-connection-with-a-run-owner). Keep the same connection ID as the existing connection in the request URL.
+You can update an existing connection with new parameters (display name, credentials, run owner identity) by using the same PUT request as for the [Create Connection request](#create-a-connection-with-a-run-owner). Keep the same connection ID as the existing connection in the request URL.
 
 > [!IMPORTANT]
 > Removing a run owner on an existing identity isn't allowed. If you want to block the usage of a service principal, you can deactivate it in your Dataverse organization. Learn more in [Deactivate an application user](/power-platform/admin/manage-application-users#activate-or-deactivate-an-application-user)
 
 ## Delete a connection with a run owner
 
-You can delete the connection using the **Delete** button in the Connection page of the Power Automate portal.
+You can delete the connection by using the **Delete** button in the Connection page of the Power Automate portal.
 
 ### Appendix
 
 ### Get the group ID of the machine or group
 
-To be able to create the connection, get the group ID associated with the machine or machine group.
+To create the connection, get the group ID associated with the machine or machine group.
 
 - If it's a group, go to **Monitor** > **Machines** > **Machine groups** and select the group. You can then get the group ID from the URL.
 - If it's a machine, go to **Data** > **Tables** > **All** > **Flow Machine Group**. Search for your machine in the list and display the column **Flow Machine Group**. It's the group ID associated with your machine.
 
 ### Get the base64 encoding of your service principal certificate
 
-You can use PowerShell to get the base64 encoding of your service principal certificate:
+Use PowerShell to get the base64 encoding of your service principal certificate:
 
 ```powershell
 $filePath = "C:\path\to\your\certificate.pfx"
@@ -374,6 +377,6 @@ To get the credential ID:
 
 To get an environment variable name:
 
-1. In the **Credential** page, select your credential and select the **View dependencies** button
+1. In the **Credential** page, select your credential and select the **View dependencies** button.
 1. Select **See in Solution**.
 1. In the solution page, search for the environment variables used by your credential and look at the **Name** column. The column value is the name of your environment variable.
